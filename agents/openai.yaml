@@ -1,0 +1,4 @@
+interface:
+  display_name: "Matter Deck · 编辑式提案"
+  short_description: "借鉴《补潮》的编排方式，为不同主题定制有具体内容与原创图形的演示文稿"
+  default_prompt: "用 $matter-deck 把我的内容编成一份像《补潮》那样克制、有自己视觉语言的演示文稿。"
