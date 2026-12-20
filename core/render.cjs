@@ -1,7 +1,7 @@
 'use strict';
 const fs=require('node:fs'),path=require('node:path');
 const {mark,doc}=require('./browser.cjs');
-const {preflight}=require('./critic.cjs');
+const {preflight,reviewCopy}=require('./critic.cjs');
 const {svgPage}=require('./visual.cjs');
 const {writePresentation}=require('./office.cjs');
 const suffix=i=>String(i+1).padStart(2,'0')+(i===0?'-cover':'-content');
@@ -39,6 +39,7 @@ async function build(base,name,original,formats=['html','pdf','pptx'],{scale=1,s
    const check=await tab.evaluate(preflight,{pages:slim,pass});
    report.passes.push(check);
    if(!check.repairs.length){
+    check.issues.push(...reviewCopy(pages));
     const failures=check.issues.filter(m=>m.level==='must');
     if(failures.length)throw Object.assign(Error(JSON.stringify(failures)),{report});
     break

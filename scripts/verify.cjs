@@ -22,6 +22,10 @@ async function verify(){
    assert.equal(await page.locator('parsererror').count(),0);
    await page.close()
   }
+  const copy=new Page('展签','#FFFFFF').text(80,80,1530,'先听见脚步，再看见人。',64,'#111111',{leading:1.6});
+  const reviewed=await build(dir+'/copy/test','展签',[copy],['html'],{session});
+  assert.deepEqual(reviewed.passes.at(-1).issues.map(i=>[i.id,i.level]),[[[1,1],'suggest']]);
+  assert(fs.readFileSync(dir+'/copy/test.html','utf8').includes(copy.items[0].value));
   const bad=new Page('fail','#000000').text(0,0,40,'中文排版溢出',80,'#FFFFFF');
   await assert.rejects(build(dir+'/failed','x',[bad],['html'],{session}),/overflow/);
   assert(!fs.existsSync(dir+'/failed.html'));

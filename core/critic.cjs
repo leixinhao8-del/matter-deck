@@ -38,7 +38,6 @@ function preflight({pages,pass}){
     if(el.scrollWidth>el.clientWidth+2||el.scrollHeight>el.clientHeight+2)flag('overflow '+el.textContent.slice(0,36));
     if(el.textContent.split('\n').length>1&&el.textContent.split('\n').at(-1).trim().length===1)flag('orphan','suggest');
     if(item.size*360/p.width<10&&p.height>p.width)flag('small at 360px','suggest');
-    if(/赋能|全链路|重塑未来|颠覆性/.test(el.textContent))flag('review generic claim','suggest');
     texts.push({r:el.getBoundingClientRect(),j,item});
    }
    if(item.kind==='table'||item.kind==='chart'){
@@ -62,4 +61,33 @@ function preflight({pages,pass}){
  });
  return {issues,repairs,choices};
 }
-module.exports={preflight};
+// Editorial prompts only. Run in Node after layout so no rewriting changes a user's text.
+function reviewCopy(pages){
+ const issues=[];
+ const rules=[
+  [/赋能|全链路|重塑未来|颠覆性|重新定义|彰显.{0,8}意义/u,'能否说清具体改变了什么？'],
+  [/^(?:先|让人先)(?:听见|听到|看见|看到|感受).{1,12}[，,]再(?:听见|听到|看见|看到|感受).{1,12}[。！!？?]?$/u,'感官对仗是否有必要？可以试试直接写场景。'],
+  [/每个人都(?:会|能)感受|让(?:你|人|我们|观众)(?:不禁|仿佛|感受到|产生共鸣)|直击心灵/u,'是否替读者预设了感受？'],
+  [/业内普遍认为|众所周知|有研究表明|据权威数据显示/u,'复核出处、年份和口径。'],
+  [/^(?:随着时代的发展|在这个日新月异的时代|值得一提的是)/u,'删掉铺垫后，意思是否更清楚？']
+ ];
+ let previous='';
+ for(const [i,page] of pages.entries()){
+  const texts=page.items.flatMap((item,j)=>item.kind==='text'?[{j,text:item.value.replace(/\n/g,'').trim(),size:item.size}]:[]);
+  const title=texts.reduce((best,t)=>!best||t.size>best.size?t:best,null);
+  const suggest=(j,reason)=>issues.push({id:[i+1,j+1],reason,level:'suggest'});
+  let pattern='';
+  for(const t of texts){
+   if(/^(?:“.*”|「.*」|『.*』|".*")[。！？]?$/u.test(t.text))continue;
+   for(const [re,reason] of rules)if(re.test(t.text))suggest(t.j,reason);
+   if(t===title){
+    if(/不是.{1,30}而是/u.test(t.text))pattern='contrast';
+    else if(/^从.{1,20}到/u.test(t.text))pattern='range';
+    if(pattern&&pattern===previous)suggest(t.j,'连续两页标题句式相同，检查是否有意并列。');
+   }
+  }
+  previous=pattern;
+ }
+ return issues;
+}
+module.exports={preflight,reviewCopy};
