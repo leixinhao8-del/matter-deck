@@ -6,6 +6,10 @@
 
 [English](README.en.md) · [直接看 PDF](examples/transit.pdf) · [下载可编辑 PPTX](https://github.com/leixinhao8-del/matter-deck/raw/refs/heads/main/examples/paper.pptx) · [安装 Skill](#安装) · [看提示词](docs/prompts.md)
 
+**还没想好做成什么？** 上传资料后，试试说「用 $matter-deck 帮我设计一下这份咖啡店的介绍」。它会先读材料，再按需给出选择。比如同一套照片，可以做成给商场招商经理看的提案、贴在店门口的海报，或让顾客滑着看的手机组图。
+
+你可以点选、自己补充，或说「你帮我决定」。不支持点选的客户端会显示编号选项。每次设计最多问 4 题，已说过的会跳过。要求明确就直接开始。
+
 ## 六分钟一班，平均等三分钟吗？
 
 如果把「等待时间的影响因素」放在第一页，我大概会直接翻过去。这次先给两张时刻表，让听众押一次答案。

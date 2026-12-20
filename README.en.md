@@ -6,6 +6,8 @@
 
 An editorial presentation skill for Codex, built around Chinese typography. Pick one concrete detail and use a different view of it on each slide. The bus lesson opens with a question and compares two timetables. The paper booklet turns the page numbers upside down to explain the fold.
 
+**Unsure what to make?** Attach your material and try “Use $matter-deck to help me present this coffee shop.” Depending on your audience, the same photos might work as a leasing proposal, a storefront poster or a phone carousel. Pick an option, type your own answer or ask the skill to decide. Clients without interactive choices use numbered replies. The skill asks at most four questions per brief and starts immediately when the request is clear.
+
 ![When a bus runs every six minutes on average, how long do you wait?](docs/images/transit.png)
 
 ![Eight pages folded from one sheet of paper](docs/images/paper.png)

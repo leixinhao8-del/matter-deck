@@ -1,4 +1,4 @@
 interface:
   display_name: "Matter Deck · 内容设计"
   short_description: "为演示、摄影、组图、海报与短片寻找适合题材的视觉语言"
-  default_prompt: "用 $matter-deck 读我的资料，选出最能说明问题的细节，为这次受众设计合适的作品，并导出和检查成品。"
+  default_prompt: "用 $matter-deck 读我的资料，方向不清楚时给我几个选项，要求明确就直接设计、导出并检查成品。"
