@@ -1,0 +1,4 @@
+eclipse portrait {"duration":12,"width":1080,"height":1920,"ended":true,"total":288,"dropped":0}
+eclipse landscape {"duration":12,"width":1920,"height":1080,"ended":true,"total":288,"dropped":0}
+product portrait {"duration":36,"width":1080,"height":1920,"ended":true,"total":864,"dropped":0}
+product landscape {"duration":36,"width":1920,"height":1080,"ended":true,"total":864,"dropped":0}

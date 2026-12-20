@@ -1,0 +1,198 @@
+[
+  {
+    "brief": "science",
+    "tool": "epic",
+    "elapsed_s": 2.59,
+    "input_sha256": "6e6f9a7012751fa05c11d8e0738a52463740abf2b0a61fd7c7e945f308d4bbac",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 63233,
+    "rgb_sha256": "c04cf1d442410f3da686cdbf1c9b96d0b3993ce148570bedf1ef340b1a630bab"
+  },
+  {
+    "brief": "science",
+    "tool": "guizang",
+    "elapsed_s": 2.576,
+    "input_sha256": "6e6f9a7012751fa05c11d8e0738a52463740abf2b0a61fd7c7e945f308d4bbac",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 62392,
+    "rgb_sha256": "23e47457b635274ad35dc8dbc6b9e0ab34ba33198962b0094a454047382a1a93"
+  },
+  {
+    "brief": "science",
+    "tool": "infocard",
+    "elapsed_s": 4.516,
+    "input_sha256": "6e6f9a7012751fa05c11d8e0738a52463740abf2b0a61fd7c7e945f308d4bbac",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 63233,
+    "rgb_sha256": "c04cf1d442410f3da686cdbf1c9b96d0b3993ce148570bedf1ef340b1a630bab"
+  },
+  {
+    "brief": "business",
+    "tool": "guizang",
+    "elapsed_s": 1.743,
+    "input_sha256": "fb1c65255be50197fdd7c9b8cacc1b7798fa96bde86bdf89c4b0ef9dbed0be0a",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 75432,
+    "rgb_sha256": "ad23e84ab7f4a205d9637c8bebd2171196482bcb87bb17da4263baf11c59f393"
+  },
+  {
+    "brief": "business",
+    "tool": "infocard",
+    "elapsed_s": 4.145,
+    "input_sha256": "fb1c65255be50197fdd7c9b8cacc1b7798fa96bde86bdf89c4b0ef9dbed0be0a",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 77076,
+    "rgb_sha256": "0bc5cde5edf6925fa9d14da9ba8cc7b03bd1af96932e4a3975321089de7b467d"
+  },
+  {
+    "brief": "business",
+    "tool": "epic",
+    "elapsed_s": 1.364,
+    "input_sha256": "fb1c65255be50197fdd7c9b8cacc1b7798fa96bde86bdf89c4b0ef9dbed0be0a",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 77076,
+    "rgb_sha256": "0bc5cde5edf6925fa9d14da9ba8cc7b03bd1af96932e4a3975321089de7b467d"
+  },
+  {
+    "brief": "cinema",
+    "tool": "infocard",
+    "elapsed_s": 5.624,
+    "input_sha256": "5fc3d1ccbbf23fd9e0580510bd59f0b887baf839eabc54948307c95388bd0b87",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 64496,
+    "rgb_sha256": "7634c8451b65570d95915f4d054a09bb25302ff070d2dc019078138112ead96f"
+  },
+  {
+    "brief": "cinema",
+    "tool": "epic",
+    "elapsed_s": 1.411,
+    "input_sha256": "5fc3d1ccbbf23fd9e0580510bd59f0b887baf839eabc54948307c95388bd0b87",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 64496,
+    "rgb_sha256": "7634c8451b65570d95915f4d054a09bb25302ff070d2dc019078138112ead96f"
+  },
+  {
+    "brief": "cinema",
+    "tool": "guizang",
+    "elapsed_s": 1.798,
+    "input_sha256": "5fc3d1ccbbf23fd9e0580510bd59f0b887baf839eabc54948307c95388bd0b87",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 63968,
+    "rgb_sha256": "bee20e3221ebc7e564de326b9fcbbb0a5fefaeacfa73ab21e0b914d0de973a05"
+  },
+  {
+    "brief": "culture",
+    "tool": "epic",
+    "elapsed_s": 1.105,
+    "input_sha256": "d3baf7ab711f57684161a0b76e44e3a21ff51ebc9bd431a7b9696565ef01ede1",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 45510,
+    "rgb_sha256": "37ce1352fa41bdbacf43d604662e3b3f72df4f4a7e3b7b2803675d27d090897f"
+  },
+  {
+    "brief": "culture",
+    "tool": "guizang",
+    "elapsed_s": 1.728,
+    "input_sha256": "d3baf7ab711f57684161a0b76e44e3a21ff51ebc9bd431a7b9696565ef01ede1",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 44613,
+    "rgb_sha256": "fcd68028783b0ef5e305f1a3191d8a91572bb250b3dc07ba5e1d9bc10a925c54"
+  },
+  {
+    "brief": "culture",
+    "tool": "infocard",
+    "elapsed_s": 2.392,
+    "input_sha256": "d3baf7ab711f57684161a0b76e44e3a21ff51ebc9bd431a7b9696565ef01ede1",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 45510,
+    "rgb_sha256": "37ce1352fa41bdbacf43d604662e3b3f72df4f4a7e3b7b2803675d27d090897f"
+  },
+  {
+    "brief": "product",
+    "tool": "guizang",
+    "elapsed_s": 2.641,
+    "input_sha256": "edf072c2541d00009b84c1b902c6028e6f0932d70aa2f5155f6e0ce33f30ca5f",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 58277,
+    "rgb_sha256": "8c8256cedfd74b76a1ab396e02877613c8378398d594851e16ce42df2fd8af6b"
+  },
+  {
+    "brief": "product",
+    "tool": "infocard",
+    "elapsed_s": 14.119,
+    "input_sha256": "edf072c2541d00009b84c1b902c6028e6f0932d70aa2f5155f6e0ce33f30ca5f",
+    "status": 2,
+    "error": "[40038:202219768:1214/231402.203433:ERROR:ui/display/mac/cv_display_link_mac.mm:221] CVDisplayLinkCr",
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 59723,
+    "rgb_sha256": "55c766b3cce9e1ab164532b38cdd95a1a5b64d616bad124a85d5aafe613cd584"
+  },
+  {
+    "brief": "product",
+    "tool": "epic",
+    "elapsed_s": 1.73,
+    "input_sha256": "edf072c2541d00009b84c1b902c6028e6f0932d70aa2f5155f6e0ce33f30ca5f",
+    "status": 0,
+    "size": [
+      1920,
+      1080
+    ],
+    "bytes": 59723,
+    "rgb_sha256": "55c766b3cce9e1ab164532b38cdd95a1a5b64d616bad124a85d5aafe613cd584"
+  }
+]

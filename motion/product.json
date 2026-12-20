@@ -1,0 +1,146 @@
+{
+ "id": "product",
+ "engine": "matter-launch",
+ "audio": "matter-score",
+ "fps": 24,
+ "brief": {
+  "audience": "需要演示、视觉提案和移动媒体的创作者",
+  "action": "读懂一个问题如何生成不同媒介，并看见如何在离线网页上切换同题不同媒介",
+  "thread": "资料与需求 → 三份实物 → 讲法与排版 → 更多题材 → 仓库",
+  "tone": "从明黄的提问切入纸色对照，作品保持自己的色彩。",
+  "limits": "原创光路为不按比例的示意。网页画面来自运行本机页面并按下真实按钮，未调用外部生成接口。"
+ },
+ "palette": {
+  "ink": "#151815",
+  "highlight": "#F9FF54",
+  "paper": "#F5F4ED",
+  "space": "#0B152D",
+  "sun": "#FFDA56"
+ },
+ "assets": {
+  "labA": "../dist/studio/lab/01-cover.png",
+  "labB": "../dist/studio/lab/02-content.png",
+  "labC": "../dist/studio/lab/03-content.png",
+  "deckA": "../dist/studio/science/01-cover.png",
+  "deckB": "../dist/studio/science/02-content.png",
+  "deckC": "../dist/studio/science/03-content.png",
+  "cardsA": "../dist/studio/eclipse/01-cover.png",
+  "cardsB": "../dist/studio/eclipse/02-content.png",
+  "cardsC": "../dist/studio/eclipse/03-content.png",
+  "poster": "../dist/studio/poster/01-cover.png",
+  "plogA": "../dist/studio/photo/01-cover.png",
+  "plogC": "../dist/studio/photo/03-content.png",
+  "plogB": "../dist/studio/photo/02-content.png",
+  "photo": "../photo/assets/1a34651.jpg",
+  "cinema": "../dist/studio/film/01-cover.png",
+  "data": "../dist/studio/economy/01-cover.png",
+  "music": "../dist/studio/blues/01-cover.png",
+  "launch": "../dist/studio/launch/01-cover.png",
+  "social": "../dist/studio/social/01-cover.png",
+  "print": "../dist/studio/print/01-cover.png",
+  "land0": "../dist/motion/capture/land0.png",
+  "land1": "../dist/motion/capture/land1.png",
+  "land2": "../dist/motion/capture/land2.png",
+  "port0": "../dist/motion/capture/port0.png",
+  "port1": "../dist/motion/capture/port1.png",
+  "port2": "../dist/motion/capture/port2.png"
+ },
+ "scenes": [
+  {
+   "id": "request",
+   "frames": 58,
+   "bg": "#F9FF54",
+   "paint": "open",
+   "preview": 0.76,
+   "caption": "把日食资料交给 Codex，做 PPT、手机图文和海报。",
+   "action": "左上写明 Skill，示例需求逐字出现，旁边已经看到讲稿。"
+  },
+  {
+   "id": "deliverables",
+   "frames": 86,
+   "bg": "#F5F4ED",
+   "paint": "result",
+   "caption": "这次做了五页演示、五张手机图文和一张海报。",
+   "action": "同题三种交付按顺序排开，注明件数和格式。"
+  },
+  {
+   "id": "directions",
+   "frames": 86,
+   "bg": "#F5F4ED",
+   "paint": "lab",
+   "preview": 0.93,
+   "caption": "一个题目，先试三种讲法。",
+   "action": "光路、观察记录和对照实验依次展开，最终并置。"
+  },
+  {
+   "id": "talk",
+   "frames": 87,
+   "bg": "#151815",
+   "paint": "deck",
+   "caption": "PPT 里的标题和正文可以继续编辑。",
+   "action": "取演示稿前三页，以一张长纸带表现叙事顺序。"
+  },
+  {
+   "id": "read",
+   "frames": 86,
+   "bg": "#F9FF54",
+   "paint": "cards",
+   "preview": 0.79,
+   "caption": "换到手机，每张图都要能单独读。",
+   "action": "竖幅三张错峰推入，逐张落定。"
+  },
+  {
+   "id": "distance",
+   "frames": 58,
+   "bg": "#0B152D",
+   "paint": "poster",
+   "caption": "远看一张海报，只留一个焦点。",
+   "action": "从海报图形的局部拉出整张海报。"
+  },
+  {
+   "id": "interact",
+   "frames": 86,
+   "bg": "#151815",
+   "paint": "site",
+   "preview": 0.5,
+   "caption": "打开离线网页，切换演示、组图和海报。",
+   "action": "在真实网页切换按钮。依次出现浏览器截取的三个真实状态。"
+  },
+  {
+   "id": "archive",
+   "frames": 87,
+   "bg": "#F5F4ED",
+   "paint": "photo",
+   "preview": 0.83,
+   "caption": "换成铁路照片，顺着光线读一座调车场。",
+   "action": "先保留摄影画幅，原照片变成封面，再依次出现组图内页。"
+  },
+  {
+   "id": "bookshelf",
+   "frames": 86,
+   "bg": "#151815",
+   "paint": "subjects",
+   "preview": 0.91,
+   "caption": "电影、数据、音乐。每次从题目重新开始。",
+   "action": "三个项目分拍接管画面，最后并置。"
+  },
+  {
+   "id": "identity",
+   "frames": 76,
+   "bg": "#151815",
+   "paint": "brand",
+   "preview": 0.54,
+   "caption": "产品自己的演示稿、图文和海报，也用这套方法完成。",
+   "action": "产品演示、社交组图和海报合成一排，六张斜切纸面合拢。"
+  },
+  {
+   "id": "endmark",
+   "frames": 68,
+   "bg": "#F9FF54",
+   "paint": "end",
+   "preview": 0.89,
+   "caption": "在 GitHub 搜 matter-deck，把仓库链接发给 Codex 安装。",
+   "action": "六条斜线合成标记，落在原仓库名和安装提示旁。"
+  }
+ ]
+}

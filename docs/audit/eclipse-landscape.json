@@ -1,0 +1,23 @@
+{
+  "file": "landscape.mp4",
+  "sha256": "b57bd1e5dee2b51dea7bcfae6412f5d48efca5b6b4aadf016725e3b720a53179",
+  "width": 1920,
+  "height": 1080,
+  "framesDecoded": 288,
+  "fps": "24/1",
+  "seconds": 12,
+  "verifiedAssets": 1,
+  "verifiedShots": 3,
+  "captionsMatched": true,
+  "sound": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "integratedLUFS": -16.52,
+    "truePeakDBTP": -3.48
+  },
+  "meanLumaChange": 0.605,
+  "review": {
+    "flatLumaFrames": [],
+    "largeLumaChangesInsideShot": []
+  }
+}

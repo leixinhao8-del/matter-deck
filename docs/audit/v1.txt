@@ -1,0 +1,24 @@
+
+> matter-deck@1.0.0 test
+> node --test tests/*.test.cjs
+
+✔ catches a box outside the 16:9 canvas (1.114542ms)
+✔ escapes a user caption (0.089ms)
+✔ keeps illustration and editable text distinct (0.983792ms)
+✔ wait times are weighted by interval length (0.05925ms)
+ℹ tests 4
+ℹ suites 0
+ℹ pass 4
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 50.099792
+Checked 4 slides. Wrote html, pdf, pptx at dist/baseline/paper
+real 6.19
+user 1.85
+sys 1.77
+Checked 4 slides. Wrote html, pdf, pptx at dist/baseline/transit
+real 4.55
+user 1.77
+sys 1.25

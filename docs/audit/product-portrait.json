@@ -1,0 +1,23 @@
+{
+  "file": "portrait.mp4",
+  "sha256": "22c0543fb7b6f5774d59f6e834b09cdaa20b611acc4545e0365da4f59df58e45",
+  "width": 1080,
+  "height": 1920,
+  "framesDecoded": 864,
+  "fps": "24/1",
+  "seconds": 36,
+  "verifiedAssets": 27,
+  "verifiedShots": 11,
+  "captionsMatched": true,
+  "sound": {
+    "sampleRate": 48000,
+    "channels": 2,
+    "integratedLUFS": -16.13,
+    "truePeakDBTP": -2.69
+  },
+  "meanLumaChange": 4.574,
+  "review": {
+    "flatLumaFrames": [],
+    "largeLumaChangesInsideShot": []
+  }
+}

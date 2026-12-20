@@ -2,9 +2,9 @@
 
 # Matter Deck
 
-**一个给 Codex 用的中文 PPT Skill。** 先找到值得讲的细节，再写标题、画图、排版。适合课堂汇报、研究答辩、作品集和创意提案。支持可编辑文字的 PowerPoint、PDF 和离线翻页 HTML。
+**一个给 Codex 用的中文 PPT Skill。** 先找到值得讲的细节，再写标题、画图、排版。适合课堂汇报、研究答辩、作品集和创意提案。支持可编辑文字的 PowerPoint、PDF 和离线翻页 HTML。现在也能用同一份材料做[手机组图和海报](#一堂课三种观看距离)。
 
-[English](README.en.md) · [直接看 PDF](examples/transit.pdf) · [下载可编辑 PPTX](https://github.com/leixinhao8-del/matter-deck/raw/refs/heads/main/examples/paper.pptx) · [安装 Skill](#安装) · [看三条完整提示词](docs/prompts.md)
+[English](README.en.md) · [直接看 PDF](examples/transit.pdf) · [下载可编辑 PPTX](https://github.com/leixinhao8-del/matter-deck/raw/refs/heads/main/examples/paper.pptx) · [安装 Skill](#安装) · [看提示词](docs/prompts.md)
 
 ## 六分钟一班，平均等三分钟吗？
 
@@ -24,13 +24,44 @@
 
 [读四页 PDF](examples/paper.pdf) · [下载 PPTX](https://github.com/leixinhao8-del/matter-deck/raw/refs/heads/main/examples/paper.pptx) · [离线 HTML](https://github.com/leixinhao8-del/matter-deck/raw/refs/heads/main/examples/paper.html) · [看插画源码](scripts/example.cjs)
 
-**到底能不能改字？** 手工书样例有 29 个独立文本框、6 个图片对象。标题、正文和图外标签能在演示软件里修改，插画能移动、替换。画进插图的数字和线条需要改源文件。当前没有把图解转换为 PowerPoint 原生图表。
+**到底能不能改字？** 手工书样例有 29 个独立文本框、6 个图片对象。标题、正文和图外标签能在演示软件里修改，插画能移动、替换。画进插图的数字和线条需要改源文件。现在做数据页时，还能单独创建原生表格和单系列非负横条图。
+
+## 一堂课，三种观看距离
+
+> 用 $matter-deck 读这份日食资料。给初中生做 5 页 PPT，先画出最难解释的地方。再做 5 张可以自己读的手机图文和 1 张展厅海报。
+
+![从交给 Codex 的任务到三种成品，取自宣传片前六秒](docs/images/v2/demo.gif)
+
+**直接看成品**　[下载课堂 PPTX](https://github.com/leixinhao8-del/matter-deck/raw/refs/heads/main/examples/eclipse/lesson.pptx) · [翻看 5 张手机原图](examples/eclipse/mobile/) · [查看海报](examples/eclipse/poster.png)
+
+![同一个日食问题分别做成光路演示、纸片实验和金环海报](docs/images/v2/distance.jpg)
+
+在教室里，老师可以沿着光线讲本影。手机上先请人拿一张纸，遮住墙上的画。到了展厅入口，先让人看到一圈细光。三份作品共用日月尺寸和来源，各自有一套阅读顺序。
+
+[三张方向稿](docs/images/v2/lab.jpg) · [课堂讲稿](docs/images/v2/science.jpg) · [手机组图](docs/images/v2/eclipse.jpg) · [交互页截图](docs/images/v2/site.jpg) · [证据与制作程序](studio/solar.json)
+
+## 从资料里找构图
+
+| 放映员最后一次走向银幕 | 2024 年收入，两种统计量 |
+|---|---|
+| ![原创导演提案](docs/images/v2/film.jpg) | ![研究报告](docs/images/v2/economy.jpg) |
+| 用幕布合拢的速度剪掉一个人。 | 把平均数和中位数放到同一把尺上。 |
+| ![铁路档案组图](docs/images/v2/photo.jpg) | ![十二小节蓝调](docs/images/v2/blues.jpg) |
+| 顺着灯光找人，最后读到他的名字。 | 先找出第九小节，再听和弦变化。 |
+
+[原创绘制程序](studio/commission.cjs) · [照片与音乐来源](photo/README.md) · [实验海报](docs/images/v2/phase.jpg) · [九张设计手记](docs/images/v2/social.jpg)
+
+### 36 秒看完制作结果
+
+![36 秒发布片的 11 个镜头](docs/images/v2/filmstrip.png)
+
+[动态图层与复现步骤](motion/README.md) · [逐镜分镜](motion/product.json) · [品牌规范](docs/brand.md)
 
 ## 安装
 
 **让 Codex 帮忙**　把这段话发给有联网和本地文件权限的 Codex。
 
-> 请检查并安装 https://github.com/leixinhao8-del/matter-deck 这个仓库根目录的 Skill，保留我已有的同名版本。读取 README，检查 Node 和 Chromium，安装所需依赖并运行 npm run demo 验证。
+> 请检查并安装 https://github.com/leixinhao8-del/matter-deck 这个仓库根目录的 Skill，如果已经安装过，先备份同名 Skill 和自己的改动，再原位更新。读取 README，检查 Node 和 Chromium，安装所需依赖并运行 npm run demo 验证。
 
 **自己安装**　需要 Git 和 Node.js 20 或更新版本。下面是 macOS / Linux 的命令。已有同名目录时先检查原版本，避免覆盖。
 
@@ -43,11 +74,29 @@ npx playwright install chromium &&
 npm run demo
 ```
 
+**已经装过**　如果原目录是干净的 Git 克隆，确认远程地址是本仓库并且当前分支是 main，进入该目录执行 `git pull --ff-only origin main && npm ci --ignore-scripts && npm test`。如果是手动复制的版本，请先备份整个目录，再更新同一位置。新脚本依赖同级 core 目录，请保留完整仓库。
+
 在 Codex 中打开新会话，输入 `$matter-deck`。如果没有显示，重启 Codex 后再试。已有可用 Chrome 时可以设置 `CHROME_PATH` 指向浏览器可执行文件，跳过 Chromium 下载。
 
 > 用 $matter-deck 把我这份调研做成 6 页答辩 PPT。开头放最出乎意料的一条访谈原话，接着用一张图说明它有多普遍。标明样本量，缺数据就留作问题。我要能改字的 PPTX 和阅读版 PDF。
 
 **只想跑示例**　也可以在任意目录克隆仓库。依赖就绪后执行 `npm run demo` 和 `npm run transit`，成品在 `dist/`。这些命令复现固定示例。制作新题目需要向 Codex 提供材料，或自行改写脚本。示例渲染不调用图片生成服务。
+
+| 命令 | 结果 |
+|---|---|
+| `npm run studio` | 科学、导演提案、统计、海报、产品演示与组图，打开 dist/studio/site/index.html 体验日食 |
+| `npm run photo` | 铁路档案与蓝调图文、备选封面、手机预览，打开 dist/studio/blues/listen.html 试听 |
+| `node studio/identity.cjs` | 字标、Banner、模块页 |
+| `npm run motion` | 先运行 studio 和 photo。需 FFmpeg 和 ffprobe。输出 36 秒与 12 秒影片，各有横竖两版 |
+| `npm run verify`、`npm run check:motion` | 浏览器检查与已生成成片的轨道、解码和来源核验 |
+
+## 哪些地方能改
+
+PPTX 的正文、简单图形、等宽表格和单系列非负横条图是独立原生对象。复杂图解在 Office 中是可移动的图片，内部文字和线条回源文件改。交付还可选离线 HTML、PDF、SVG、PNG、JPG、总览和 ZIP。MP4 从时间线重建。没有把任意现有 PPTX 无损导入的功能。
+
+内容判断、画面构思和复杂改稿需要 Codex 或作者。脚本负责记录来源、画布计算、排版、测量、编码和复现。安装后的示例构建不需付费素材 API。暂未验证原生 PowerPoint、Keynote、其他操作系统和真实平台压缩。
+
+[设计方法](references/direction.md) · [项目结构](docs/architecture.md) · [验收记录](QUALITY_REPORT.md) · [更新记录](CHANGELOG.md)
 
 ## 这套方法从哪里来？
 

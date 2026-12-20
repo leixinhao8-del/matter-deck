@@ -1,0 +1,254 @@
+[
+  {
+    "id": "1a34651",
+    "file": "assets/1a34651.jpg",
+    "alt": "暮色里的调车场，前景一盏灯与右侧天际亮点。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1942-12",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34651v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Departure_yard_at_twilight,_Chicago,_Illinois_fsac1a34651u.jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "db9683e86fd996f14effc9cbfeca3d2933967e993c57661bebcc97e31f5597f4",
+    "protect": [
+      0.41,
+      0.16,
+      0.89,
+      0.73
+    ],
+    "subject": [
+      0.66,
+      0.59
+    ],
+    "order": 1,
+    "keep": true,
+    "hero": true,
+    "reason": "首图，前景灯与远处亮点相互照应。"
+  },
+  {
+    "id": "1a34676",
+    "file": "assets/1a34676.jpg",
+    "alt": "左侧一排高窗，窗下是密集停放的机车。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1942-12",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34676v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Chicago_and_Northwestern_railroad_locomotive_shop_fsac.1a34676u.jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "49af081af45a71703ea9da2938d5ad5b93422da60a729eaf93126a79e8c71b9c",
+    "protect": [
+      0.1,
+      0.16,
+      0.87,
+      0.81
+    ],
+    "subject": [
+      0.51,
+      0.46
+    ],
+    "order": 2,
+    "keep": true,
+    "hero": false,
+    "reason": "并置，窗光覆盖场内。"
+  },
+  {
+    "id": "1a34677",
+    "file": "assets/1a34677.jpg",
+    "alt": "普罗维索机车库里，机车旁的火光。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1942-12",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34677v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:C_%26_NW_RR;_locomotives_in_the_roundhouse_at_Proviso_yard1a34677v.jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "30d872f84813af6d23ce08108ed8beaf0e3b9e3b4559414c59037eefc0a12cf1",
+    "protect": [
+      0.18,
+      0.29,
+      0.88,
+      0.82
+    ],
+    "subject": [
+      0.58,
+      0.56
+    ],
+    "order": 3,
+    "keep": true,
+    "hero": false,
+    "reason": "并置，火光缩成一点。"
+  },
+  {
+    "id": "1a34679",
+    "file": "assets/1a34679.jpg",
+    "alt": "雪地上，钢轨在编组场内分开、并拢。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1942-12",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34679v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:General_view_of_one_of_the_classification_yards_of_the_C_%26_NW_RR_(i.e._Chicago_and_North_Western_railroad),_Chicago,_Ill._LCCN2017878064.jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "bd803042f1a0e73dcddb3b440e79cde797f7a8966266b14326e3fb99c1a953e4",
+    "protect": [
+      0.18,
+      0.15,
+      0.83,
+      0.82
+    ],
+    "subject": [
+      0.51,
+      0.45
+    ],
+    "order": 4,
+    "keep": true,
+    "hero": false,
+    "reason": "全景，先看分叉，再找下方的人影。"
+  },
+  {
+    "id": "1a34623",
+    "file": "assets/1a34623.jpg",
+    "alt": "驼峰调车场，一名工作人员操作信号开关。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1942-12",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34623v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Hump_master_in_a_Chicago_and_Northwestern_railroad_yard_1a34623v.jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "ff1e7aa9af429b3245874503ed6e73a40bc28b201195cd00fdaadce71904cbf7",
+    "protect": [
+      0.46,
+      0.19,
+      0.94,
+      0.82
+    ],
+    "subject": [
+      0.67,
+      0.49
+    ],
+    "order": 5,
+    "keep": true,
+    "hero": false,
+    "reason": "手势从左到右聚焦面板。"
+  },
+  {
+    "id": "1a34654",
+    "file": "assets/1a34654.jpg",
+    "alt": "维修工正在为机车加注润滑脂。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1942-12",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34654v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Greasing_a_locomotive_in_the_roundhouse_at_Proviso1a34654v.jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "8fde715b7e06eb9ca9e818a7c5c707d5442144f7f1b231bbebf59b8196dd2bd1",
+    "protect": [
+      0.38,
+      0.22,
+      0.82,
+      0.82
+    ],
+    "subject": [
+      0.58,
+      0.45
+    ],
+    "order": 6,
+    "keep": true,
+    "hero": false,
+    "reason": "工人与巨轮的尺度。"
+  },
+  {
+    "id": "1a34685",
+    "file": "assets/1a34685.jpg",
+    "alt": "普罗维索编组场，工人为修复的守车收尾。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1943-04",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34685v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_C_%26_NW_RR,_putting_the_finishing_touches_on_a_rebuilt_caboose_at_the_rip_tracks_at_Proviso_yard,_Chicago,_Ill..jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "81b87e9dff54029cc4c0fda48c75b83f7cc296d0f31e91deb142d216a13c39b9",
+    "protect": [
+      0.2,
+      0.27,
+      0.77,
+      0.88
+    ],
+    "subject": [
+      0.53,
+      0.55
+    ],
+    "order": 7,
+    "keep": true,
+    "hero": false,
+    "reason": "以车身的红色打断上一段暗调。"
+  },
+  {
+    "id": "1a34671",
+    "file": "assets/1a34671.jpg",
+    "alt": "Joseph Klesken 在一天的工作结束后洗漱。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1943-04",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34671v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:Jack_Delano_-_Joseph_Klesken_washing_up_after_a_day%27s_work_at_the_rip_tracks_at_Proviso_yards_of_the_C_%26_NW_RR.,_Chicago,_Ill..jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "d883c958d1b7a722fa0c03a58ae1d836699e4fc069060e3d0272392da9f5d6bb",
+    "protect": [
+      0.08,
+      0.12,
+      0.91,
+      0.89
+    ],
+    "subject": [
+      0.57,
+      0.5
+    ],
+    "order": 8,
+    "keep": true,
+    "hero": false,
+    "reason": "人名和动作收尾。"
+  },
+  {
+    "id": "1a34627",
+    "file": "assets/1a34627.jpg",
+    "alt": "远处蒸汽和铁轨。画面右边出现明显的浅色纵带。",
+    "by": "Jack Delano",
+    "collection": "Library of Congress • FSA/OWI",
+    "city": "Chicago, Illinois",
+    "date": "1942-12",
+    "url": "https://tile.loc.gov/storage-services/service/pnp/fsac/1a34000/1a34600/1a34627v.jpg",
+    "rightsURL": "https://commons.wikimedia.org/wiki/File:C%26NWRR_Proviso_yard_fsac.1a34627u.jpg",
+    "rights": "US public domain • work of US federal government",
+    "checked": "2026-12-14",
+    "sha256": "d2f7ecf1faa5ea372a4e327035e5dca104e2f66370c7cf1125a07ca93c9aea2f",
+    "protect": [
+      0.1,
+      0.1,
+      0.61,
+      0.8
+    ],
+    "subject": [
+      0.45,
+      0.45
+    ],
+    "order": 9,
+    "keep": false,
+    "hero": false,
+    "reason": "原档右侧色带突兀，保留在接触印样，不进入成片。"
+  }
+]

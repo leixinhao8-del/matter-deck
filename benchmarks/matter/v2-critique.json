@@ -1,0 +1,57 @@
+{
+  "title": "五题同稿",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "scale": 1,
+  "formats": [
+    "html",
+    "pdf",
+    "pptx"
+  ],
+  "passes": [
+    {
+      "issues": [],
+      "repairs": [],
+      "choices": []
+    }
+  ],
+  "slides": [
+    {
+      "title": "月亮为什么有时只亮一半？",
+      "items": [
+        "text",
+        "text"
+      ]
+    },
+    {
+      "title": "卖得更多，为什么赚得更少？",
+      "items": [
+        "text",
+        "text"
+      ]
+    },
+    {
+      "title": "灯灭以后，影子还在",
+      "items": [
+        "text",
+        "text"
+      ]
+    },
+    {
+      "title": "唱片的另一面",
+      "items": [
+        "text",
+        "text"
+      ]
+    },
+    {
+      "title": "一张票，两次入场",
+      "items": [
+        "text",
+        "text"
+      ]
+    }
+  ]
+}

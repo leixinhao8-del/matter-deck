@@ -1,0 +1,22 @@
+{
+  "brief":{"subject":"遮住太阳的尺度","mode":"art","audience":"第一次学视直径的中学生","goal":"用观察者视角分清绝对直径与视直径，区分日全食与日环食","situation":"课堂讲解、手机自读和展厅入口","constraints":["不提供观测日期预测","示意图标明非等比","观日安全是必要信息"]},
+  "facts":[
+   {"id":"sun","type":"fact","claim":"太阳半径约 70 万 km，与地球相距约 1.5 亿 km","radius":700000,"distance":150000000,"source":"https://science.nasa.gov/sun/facts/"},
+   {"id":"moon","type":"fact","claim":"月球半径约 1740 km，平均距离约 384400 km","radius":1740,"distance":384400,"source":"https://science.nasa.gov/moon/facts/"},
+   {"id":"types","type":"fact","claim":"观测位置和月球的视直径影响能看见的日食种类","source":"https://science.nasa.gov/eclipses/types/"},
+   {"id":"safety","type":"fact","claim":"日偏食及日环食全程需专用太阳滤镜，太阳镜不能代替。可用针孔投影间接观看。","source":"https://science.nasa.gov/eclipses/safety/"},
+   {"id":"model","type":"hypothesis","claim":"把轨道的连续变化离散成几幅示意；表观大小取近似平均值，仅用于数量级。"}
+  ],
+  "directions":[
+   {"id":"ray","idea":"把观察者放进剖面，影子是一条路","structure":"横向光路，标明光源、遮挡物和落点","reference":"几何光学课本的边缘光线","palette":"夜蓝、太阳黄","type":"黑体与工程数字","use":"课堂因果讲解","risk":"跨度压缩会被误读成等比"},
+   {"id":"log","idea":"把失去的光当作一段时间","structure":"连续观测记录，圆盘的缺口逐格推进","reference":"天文底片接触印样","palette":"暗棕黑、乳白","type":"宋体和等宽","use":"展览与观察日志","risk":"未标明示意会被当作实测"},
+   {"id":"test","idea":"先让读者做一次遮挡实验","structure":"手持纸片，近大远小的二联对照","reference":"纸张教具与课堂问答","palette":"珊瑚红和黑","type":"大号粗黑体","use":"互动开场","risk":"纸片不代表真实天体尺寸"}
+  ],
+  "dna":{"clue":"同一条视线上的两个圆缘，距离改变时谁能盖住谁","evidence":["sun","moon","types"],"decision":"ray","palette":{"paper":"#0B152D","ink":"#F1F4ED","sun":"#FFDA56","line":"#879EBD","shade":"#203356"},"type":{"display":"PingFang SC","numbers":"Helvetica Neue","small":"Menlo"},"grid":"演示以光轴横贯，手机纵向逐步观察","motion":"月面扫过亮盘，径向尺度保持连续","rationale":"讲解需要看到遮挡与视角的因果。光路剖面作主线，观测日志只作情景引入，纸片实验可作为课堂补充。金色仅指直射光和亮面。"},
+  "targets":{
+   "lab":{"mode":"lab","canvas":"deck","intent":"同题三种组织结构","beats":[["ray","影子在哪里结束",["types","model"]],["log","按顺序看一次遮挡",["types","model"]],["test","用纸片做距离实验",["model"]]]},
+   "science":{"mode":"deck","canvas":"deck","intent":"投影讲解","beats":[["open","建立尺度疑问",["types"]],["ray","说明本影怎样形成",["types","model"],"从眼前的圆切换到侧面"],["scale","从真实尺寸推算视直径",["sun","moon","model"]],["pair","解释金环与全食",["types"]],["safe","给出安全观察方法",["safety"]]]},
+   "eclipse":{"mode":"social","canvas":"social","intent":"五次滑动读懂视直径","beats":[["hook","让读者看见缺口",["types"]],["near","用纸片验证距离",["model"]],["math","比较尺寸与距离",["sun","moon"]],["ring","对照两种结果",["types"]],["pin","留下可以做的实验",["safety"]]]},
+   "poster":{"mode":"poster","canvas":"social","intent":"入口海报，远看金环，近看一句解释","beats":[["print","只留一道光",["types"]]]}
+  }
+}

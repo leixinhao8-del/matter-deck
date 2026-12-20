@@ -1,0 +1,56 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Matter Deck · 一个题目的四种观看距离</title>
+<style>
+*{box-sizing:border-box}body{--black:#151815;--yellow:#f9ff54;--paper:#f5f4ed;background:var(--paper);color:var(--black);margin:0;font:18px "Helvetica Neue",Arial,"PingFang SC",sans-serif}
+button,a{font:inherit;color:inherit;cursor:pointer;background:transparent;border:0;padding:0}
+button:focus-visible,a:focus-visible{outline:3px solid #b04e1e;outline-offset:4px}
+header,nav,.controls,footer{display:flex;align-items:center;justify-content:space-between}
+header{padding:24px 4vw;border-bottom:1px solid #c7c7bf}header b{font-size:38px;letter-spacing:-2px}header span{font-size:16px}
+.logo{display:flex;align-items:center;gap:14px}.mark{width:28px;height:35px;display:flex;gap:2px;transform:skew(-16deg)}
+.mark i{width:4px;background:var(--black);transform:translateY(calc(var(--i)*1px))}
+article{min-height:calc(100svh - 98px);padding:4vw;display:grid;align-items:center;grid-template-columns:34% 61%;gap:5%}
+small{font:14px Menlo,monospace;letter-spacing:1px}
+h1{font-size:clamp(42px,4.85vw,94px);font-weight:600;letter-spacing:-.05em;line-height:1.12;margin:32px 0 56px}
+nav{border-bottom:1px solid #999;gap:0}nav button{flex:1;padding:14px 6px;font-size:clamp(16px,1.48vw,26px)}
+nav button[aria-pressed=true]{background:var(--black);color:var(--yellow)}
+h2{margin:32px 0 0;font-size:clamp(21px,1.88vw,40px);letter-spacing:-.04em}
+p{line-height:1.64;font-size:clamp(17px,1.35vw,24px);margin-top:14px}#info{min-height:5em}
+.window{height:min(65vh,42vw);display:grid;place-items:center;background:#e3e3da;padding:2.4vw;position:relative}
+#display{position:absolute;inset:5%;width:90%;height:90%;object-fit:contain}#view{width:100%;height:100%;cursor:zoom-in}
+.controls{gap:12px;padding:17px 0;font-size:16px}.controls span:nth-child(2){margin-right:auto}.controls button{font-size:28px;min-width:44px}#pager{font:15px Menlo,monospace}
+button:disabled{opacity:.25;cursor:default}
+section{background:var(--black);color:var(--paper);padding:8vw 5vw;display:grid;gap:5%;grid-template-columns:1fr 1fr;align-items:center}
+section h2{font-size:clamp(38px,4.6vw,84px);max-width:12em;line-height:1.19;margin:0 0 30px}
+input{width:100%;accent-color:var(--yellow)}.sun{width:min(35vw,460px);aspect-ratio:1;background:#ffda56;border-radius:50%;margin:auto;position:relative}
+#moon{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:#0B152D;border-radius:50%;width:92%;aspect-ratio:1}output{display:block;margin:16px 0 0;font-size:19px;color:var(--yellow)}
+footer{padding:3.8vw;background:var(--yellow);gap:20px;flex-wrap:wrap}
+dialog{position:fixed;inset:0;margin:auto;padding:0;max-width:98vw;background:transparent;border:none}dialog::backdrop{background:#101410ed}dialog img{max-width:96vw;max-height:92vh;display:block;cursor:zoom-out}
+@media(max-width:815px){header{padding:16px 5vw}header b{font-size:28px}header span{font-size:11px}.mark{width:22px;height:23px}article{display:flex;flex-direction:column;gap:20px;align-items:stretch;padding:25px 5vw;min-height:0}h1{font-size:clamp(32px,7.6vw,54px);margin:8px 0 20px}h1 br{display:none}small{font-size:11px}nav button{padding:10px 2px}
+article h2{margin-top:18px;font-size:21px}#info{min-height:0;margin:8px 0 0;font-size:15px}.window{height:42svh}
+.controls{font-size:13px;gap:6px;padding:8px 0}.controls button{min-width:32px}#pager{font-size:12px}section{grid-template-columns:1fr;gap:40px;padding:58px 6vw}section h2{font-size:36px}section p,footer{font-size:16px}.sun{width:58vw}footer{padding:24px}}
+</style>
+<header><div class="logo"><div class="mark" aria-hidden="true"></div><b>Matter Deck</b></div><span>Design follows the subject.</span></header>
+<main><article><div><small>设计研究　/　日食</small><h1>一个题目，<br>四种看法。</h1><nav aria-label="查看不同版本"></nav><h2 id="headline"></h2><p id="info"></p></div>
+<div><div class="window"><button id="view" aria-label="放大作品"><img id="display" alt=""></button></div>
+<div class="controls" aria-live="polite"><span id="pager"></span><span id="task"></span><button id="prev" aria-label="上一页">←</button><button id="next" aria-label="下一页">→</button></div></div></article>
+<section><div class="sun"><div id="moon"></div></div><div><h2>动一动月亮，<br>留下多少光？</h2><p>把两个圆心对齐。假设太阳的视直径固定，拖动滑块改变月球的相对视直径。月球离我们越近，看起来就越大。</p><label for="size">月球相对太阳的视直径（示意）</label><p><input type="range" id="size" min="90" max="108" value="92"></p><output for="size"></output><p>示意不含日冕，不能用来预测日食。请勿裸眼直视太阳。</p></div></section></main>
+<footer><strong>Matter Deck　/　Codex 设计工具</strong><a href="https://github.com/leixinhao8-del/matter-deck" rel="noreferrer">访问项目仓库 ↗</a></footer>
+<dialog><button aria-label="关闭大图"><img alt="作品放大图"></button></dialog>
+<script>
+const data=/* MOUNT */{},q=id=>document.getElementById(id);
+let mode='deck',index=0;
+for(let i=-3;i<3;i++)document.querySelector('.mark').appendChild(document.createElement('i')).style.setProperty('--i',i);
+function show(k,n){
+ mode=k;index=n;let d=data[k],s=d.slides[n];
+ for(const el of document.querySelectorAll('[data-mode]'))el.setAttribute('aria-pressed',el.dataset.mode===k);
+ q('display').src=s.src;q('display').alt=s.task;q('pager').innerText=(n+1)+' / '+d.slides.length;
+ q('task').innerText=s.task;q('headline').innerText=d.headline;q('info').innerText=d.description;
+ q('prev').disabled=n===0;q('next').disabled=n===d.slides.length-1
+}
+for(const k of Object.keys(data)){const el=document.createElement('button');el.dataset.mode=k;el.innerText=data[k].title;el.onclick=()=>show(k,0);document.querySelector('nav').appendChild(el)}
+q('next').onclick=()=>show(mode,index+1);q('prev').onclick=()=>show(mode,index-1);
+const dlg=document.querySelector('dialog');
+q('view').onclick=()=>{dlg.querySelector('img').src=q('display').src;dlg.showModal()};dlg.onclick=()=>dlg.close();
+q('size').oninput=()=>{let v=+q('size').value;q('moon').style.width=v+'%';document.querySelector('output').textContent=v+'%　'+(v<100?'日环食，边缘留下一圈光。':v===100?'两个圆缘重合。':'日全食，光球层被遮住。')};
+q('size').oninput();show(mode,index);
+</script></html>

@@ -1,0 +1,112 @@
+[
+  {
+    "id": "science",
+    "hashes": {
+      "epic": "c04cf1d442410f3da686cdbf1c9b96d0b3993ce148570bedf1ef340b1a630bab",
+      "guizang": "23e47457b635274ad35dc8dbc6b9e0ab34ba33198962b0094a454047382a1a93",
+      "infocard": "c04cf1d442410f3da686cdbf1c9b96d0b3993ce148570bedf1ef340b1a630bab",
+      "v1": "c04cf1d442410f3da686cdbf1c9b96d0b3993ce148570bedf1ef340b1a630bab",
+      "v2": "c04cf1d442410f3da686cdbf1c9b96d0b3993ce148570bedf1ef340b1a630bab"
+    },
+    "max_channel_difference": {
+      "epic-guizang": 2,
+      "epic-infocard": 0,
+      "epic-v1": 0,
+      "epic-v2": 0,
+      "guizang-infocard": 2,
+      "guizang-v1": 2,
+      "guizang-v2": 2,
+      "infocard-v1": 0,
+      "infocard-v2": 0,
+      "v1-v2": 0
+    }
+  },
+  {
+    "id": "business",
+    "hashes": {
+      "epic": "0bc5cde5edf6925fa9d14da9ba8cc7b03bd1af96932e4a3975321089de7b467d",
+      "guizang": "ad23e84ab7f4a205d9637c8bebd2171196482bcb87bb17da4263baf11c59f393",
+      "infocard": "0bc5cde5edf6925fa9d14da9ba8cc7b03bd1af96932e4a3975321089de7b467d",
+      "v1": "0bc5cde5edf6925fa9d14da9ba8cc7b03bd1af96932e4a3975321089de7b467d",
+      "v2": "0bc5cde5edf6925fa9d14da9ba8cc7b03bd1af96932e4a3975321089de7b467d"
+    },
+    "max_channel_difference": {
+      "epic-guizang": 2,
+      "epic-infocard": 0,
+      "epic-v1": 0,
+      "epic-v2": 0,
+      "guizang-infocard": 2,
+      "guizang-v1": 2,
+      "guizang-v2": 2,
+      "infocard-v1": 0,
+      "infocard-v2": 0,
+      "v1-v2": 0
+    }
+  },
+  {
+    "id": "cinema",
+    "hashes": {
+      "epic": "7634c8451b65570d95915f4d054a09bb25302ff070d2dc019078138112ead96f",
+      "guizang": "bee20e3221ebc7e564de326b9fcbbb0a5fefaeacfa73ab21e0b914d0de973a05",
+      "infocard": "7634c8451b65570d95915f4d054a09bb25302ff070d2dc019078138112ead96f",
+      "v1": "7634c8451b65570d95915f4d054a09bb25302ff070d2dc019078138112ead96f",
+      "v2": "7634c8451b65570d95915f4d054a09bb25302ff070d2dc019078138112ead96f"
+    },
+    "max_channel_difference": {
+      "epic-guizang": 2,
+      "epic-infocard": 0,
+      "epic-v1": 0,
+      "epic-v2": 0,
+      "guizang-infocard": 2,
+      "guizang-v1": 2,
+      "guizang-v2": 2,
+      "infocard-v1": 0,
+      "infocard-v2": 0,
+      "v1-v2": 0
+    }
+  },
+  {
+    "id": "culture",
+    "hashes": {
+      "epic": "37ce1352fa41bdbacf43d604662e3b3f72df4f4a7e3b7b2803675d27d090897f",
+      "guizang": "fcd68028783b0ef5e305f1a3191d8a91572bb250b3dc07ba5e1d9bc10a925c54",
+      "infocard": "37ce1352fa41bdbacf43d604662e3b3f72df4f4a7e3b7b2803675d27d090897f",
+      "v1": "37ce1352fa41bdbacf43d604662e3b3f72df4f4a7e3b7b2803675d27d090897f",
+      "v2": "37ce1352fa41bdbacf43d604662e3b3f72df4f4a7e3b7b2803675d27d090897f"
+    },
+    "max_channel_difference": {
+      "epic-guizang": 2,
+      "epic-infocard": 0,
+      "epic-v1": 0,
+      "epic-v2": 0,
+      "guizang-infocard": 2,
+      "guizang-v1": 2,
+      "guizang-v2": 2,
+      "infocard-v1": 0,
+      "infocard-v2": 0,
+      "v1-v2": 0
+    }
+  },
+  {
+    "id": "product",
+    "hashes": {
+      "epic": "55c766b3cce9e1ab164532b38cdd95a1a5b64d616bad124a85d5aafe613cd584",
+      "guizang": "8c8256cedfd74b76a1ab396e02877613c8378398d594851e16ce42df2fd8af6b",
+      "infocard": "55c766b3cce9e1ab164532b38cdd95a1a5b64d616bad124a85d5aafe613cd584",
+      "v1": "55c766b3cce9e1ab164532b38cdd95a1a5b64d616bad124a85d5aafe613cd584",
+      "v2": "55c766b3cce9e1ab164532b38cdd95a1a5b64d616bad124a85d5aafe613cd584"
+    },
+    "max_channel_difference": {
+      "epic-guizang": 2,
+      "epic-infocard": 0,
+      "epic-v1": 0,
+      "epic-v2": 0,
+      "guizang-infocard": 2,
+      "guizang-v1": 2,
+      "guizang-v2": 2,
+      "infocard-v1": 0,
+      "infocard-v2": 0,
+      "v1-v2": 0
+    }
+  }
+]

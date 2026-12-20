@@ -1,0 +1,126 @@
+{
+  "date": "2026-12-14",
+  "engine": "GitHub repository search, default ranking, first 5",
+  "queries": [
+    {
+      "query": "presentation skill",
+      "returned": [
+        "op7418/guizang-ppt-skill",
+        "lewislulu/html-ppt-skill",
+        "chuspeeism/dashi-ppt-skill",
+        "ningzimu/codex-ppt-skill",
+        "zarazhangrui/frontend-slides"
+      ]
+    },
+    {
+      "query": "xiaohongshu generator",
+      "returned": [
+        "HisMax/RedInk",
+        "shaozheng0503/Xiaohongshu-Content-Generator",
+        "Rpeng666/Ant-Card",
+        "ycyliu/travel-planner-skill",
+        "ziguishian/MxPage"
+      ]
+    },
+    {
+      "query": "design agent design skill",
+      "returned": [
+        "kaankiziltug/logo-design-skill",
+        "Owl-Listener/designer-skills",
+        "LottieFiles/motion-design-skill",
+        "ConardLi/garden-skills",
+        "isjiamu/gzh-design-skill"
+      ]
+    },
+    {
+      "query": "editorial-design skill",
+      "returned": [
+        "shaom/infocard-skills",
+        "op7418/guizang-social-card-skill",
+        "yanliudesign/mono-color-skill",
+        "wnby/photo-relic-editorial",
+        "op7418/guizang-yingzao-skill"
+      ]
+    },
+    {
+      "query": "html-to-pptx",
+      "returned": [
+        "g21589/PPTX2HTML",
+        "chuspeeism/dashi-ppt-skill",
+        "meshesha/PPTXjs",
+        "Hasasasa/html-to-editable-pptx",
+        "Design-Arena/html-to-pptx"
+      ]
+    },
+    {
+      "query": "design tokens",
+      "returned": [
+        "lukasoppermann/design-tokens",
+        "sturobson/Awesome-Design-Tokens",
+        "DouyinFE/semi-design",
+        "opentable/design-tokens",
+        "lukasoppermann/design-token-transformer"
+      ]
+    },
+    {
+      "query": "chart visualization svg",
+      "returned": [
+        "d3/d3",
+        "apache/echarts",
+        "apexcharts/apexcharts.js",
+        "zcreativelabs/react-simple-maps",
+        "airbnb/visx"
+      ]
+    },
+    {
+      "query": "motion design code",
+      "returned": [
+        "howseen-ai/claude-motion-design",
+        "whaleyxbt/claude-motion",
+        "Vincentwei1021/video-shotcraft",
+        "lovisdotio/motion2code",
+        "iart-ai/motion-design-skills"
+      ]
+    },
+    {
+      "query": "automated slide quality",
+      "returned": [
+        "aryankumawat/SlideSmith-Multi-Agent-AI-Slide-Maker-",
+        "tpos8/astro-presentation-skill",
+        "Ebinezer-cloud/ppt-slide-extractor",
+        "satvikpandurangi/AirQuality-Smart-Window",
+        "SamarthIchageri844/AirQuality-Smart-Window"
+      ]
+    },
+    {
+      "query": "html to image",
+      "returned": [
+        "bubkoo/html-to-image",
+        "tsayen/dom-to-image",
+        "frinyvonnick/node-html-to-image",
+        "vercel/satori",
+        "spatie/browsershot"
+      ]
+    },
+    {
+      "query": "multi-agent slide generator",
+      "returned": [
+        "cyrus2281/MAC-SlideGenerator",
+        "aqsaa2/Autogen_MultiAgent_Slide_Generator",
+        "vonhatcuong/Slide-Generator",
+        "LongNgHuynh/Slide-Generator",
+        "KadircanKara/slideshow-generator"
+      ]
+    },
+    {
+      "query": "design review agent",
+      "returned": [
+        "pbakaus/impeccable",
+        "DY-2026/GameDesignOS",
+        "ksimback/looper",
+        "salitronic/eda-agent",
+        "wong2/diffx"
+      ]
+    }
+  ]
+}

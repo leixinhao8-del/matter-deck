@@ -1,0 +1,92 @@
+[
+  {
+    "brief": "science",
+    "a": "epic",
+    "b": "guizang",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "science",
+    "a": "epic",
+    "b": "infocard",
+    "max_rgb_delta": 0
+  },
+  {
+    "brief": "science",
+    "a": "guizang",
+    "b": "infocard",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "business",
+    "a": "epic",
+    "b": "guizang",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "business",
+    "a": "epic",
+    "b": "infocard",
+    "max_rgb_delta": 0
+  },
+  {
+    "brief": "business",
+    "a": "guizang",
+    "b": "infocard",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "cinema",
+    "a": "epic",
+    "b": "guizang",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "cinema",
+    "a": "epic",
+    "b": "infocard",
+    "max_rgb_delta": 0
+  },
+  {
+    "brief": "cinema",
+    "a": "guizang",
+    "b": "infocard",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "culture",
+    "a": "epic",
+    "b": "guizang",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "culture",
+    "a": "epic",
+    "b": "infocard",
+    "max_rgb_delta": 0
+  },
+  {
+    "brief": "culture",
+    "a": "guizang",
+    "b": "infocard",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "product",
+    "a": "epic",
+    "b": "guizang",
+    "max_rgb_delta": 2
+  },
+  {
+    "brief": "product",
+    "a": "epic",
+    "b": "infocard",
+    "max_rgb_delta": 0
+  },
+  {
+    "brief": "product",
+    "a": "guizang",
+    "b": "infocard",
+    "max_rgb_delta": 2
+  }
+]

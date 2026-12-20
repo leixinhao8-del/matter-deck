@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-14",
+  "repositories": {
+    "Hasasasa/html-to-editable-pptx": {
+      "branch": "main",
+      "sha": "17c1dbb76e958543dc2741a7d50ca374354f33b7",
+      "repo_url": "https://github.com/Hasasasa/html-to-editable-pptx",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 51,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/Hasasasa/html-to-editable-pptx/blob/17c1dbb76e958543dc2741a7d50ca374354f33b7/SKILL.md",
+          "blob": "8325b021cbeff219d078cc3e92ea0194c7163c50",
+          "bytes": 26600
+        },
+        {
+          "path": "requirements.txt",
+          "url": "https://github.com/Hasasasa/html-to-editable-pptx/blob/17c1dbb76e958543dc2741a7d50ca374354f33b7/requirements.txt",
+          "blob": "61d2f2fb0931c7779c164d51841d98c6ee334229",
+          "bytes": 198
+        },
+        {
+          "path": "scripts/assemble.py",
+          "url": "https://github.com/Hasasasa/html-to-editable-pptx/blob/17c1dbb76e958543dc2741a7d50ca374354f33b7/scripts/assemble.py",
+          "blob": "4665ad944f2395c1392a7b9dbb3f3c7be84c80fa",
+          "bytes": 51574
+        },
+        {
+          "path": "scripts/measure.py",
+          "url": "https://github.com/Hasasasa/html-to-editable-pptx/blob/17c1dbb76e958543dc2741a7d50ca374354f33b7/scripts/measure.py",
+          "blob": "30c860226ee79818758196d472041a689d7eb524",
+          "bytes": 64877
+        },
+        {
+          "path": "scripts/visual_audit.py",
+          "url": "https://github.com/Hasasasa/html-to-editable-pptx/blob/17c1dbb76e958543dc2741a7d50ca374354f33b7/scripts/visual_audit.py",
+          "blob": "a122aa1877c9a5a2e25325ae5c7eddc0ab2cf187",
+          "bytes": 21039
+        }
+      ]
+    },
+    "HisMax/RedInk": {
+      "branch": "main",
+      "sha": "9e2c62fb1236d4bc07d977418452519dc4340930",
+      "repo_url": "https://github.com/HisMax/RedInk",
+      "visibility": "public",
+      "spdx": "NOASSERTION",
+      "entries": 209,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "LICENSE",
+          "url": "https://github.com/HisMax/RedInk/blob/9e2c62fb1236d4bc07d977418452519dc4340930/LICENSE",
+          "blob": "e8172dfc76c8c6337305bd1788fcfa2dd507d1ba",
+          "bytes": 2033
+        },
+        {
+          "path": "backend/prompts/outline_prompt.txt",
+          "url": "https://github.com/HisMax/RedInk/blob/9e2c62fb1236d4bc07d977418452519dc4340930/backend/prompts/outline_prompt.txt",
+          "blob": "e2c9821b6366333a48b011445152aed5d1134348",
+          "bytes": 2962
+        },
+        {
+          "path": "backend/services/image.py",
+          "url": "https://github.com/HisMax/RedInk/blob/9e2c62fb1236d4bc07d977418452519dc4340930/backend/services/image.py",
+          "blob": "e1c8318130b6eea6579b6096ebac0ab38ee0d8db",
+          "bytes": 34790
+        }
+      ]
+    },
+    "OrRon/EpicInfographics": {
+      "branch": "main",
+      "sha": "bf97e589df21302aacb24d9c7631393e81b9a015",
+      "repo_url": "https://github.com/OrRon/EpicInfographics",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 135,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "examples/attention-spotlight/brief.md",
+          "url": "https://github.com/OrRon/EpicInfographics/blob/bf97e589df21302aacb24d9c7631393e81b9a015/examples/attention-spotlight/brief.md",
+          "blob": "b7be2852092fd976ec55c255483b3b478c3ea651",
+          "bytes": 2245
+        },
+        {
+          "path": "skills/epic-infographics/SKILL.md",
+          "url": "https://github.com/OrRon/EpicInfographics/blob/bf97e589df21302aacb24d9c7631393e81b9a015/skills/epic-infographics/SKILL.md",
+          "blob": "221573f338ab61bd4e24d495114f40134c044d89",
+          "bytes": 13335
+        },
+        {
+          "path": "skills/epic-infographics/package.json",
+          "url": "https://github.com/OrRon/EpicInfographics/blob/bf97e589df21302aacb24d9c7631393e81b9a015/skills/epic-infographics/package.json",
+          "blob": "5e5fd42c84efb828585885218c84bdc5c666c1d2",
+          "bytes": 368
+        },
+        {
+          "path": "skills/epic-infographics/references/composition.md",
+          "url": "https://github.com/OrRon/EpicInfographics/blob/bf97e589df21302aacb24d9c7631393e81b9a015/skills/epic-infographics/references/composition.md",
+          "blob": "09e50e2ade20f69d6d4c0a664ff7c59aeedb7df6",
+          "bytes": 5541
+        },
+        {
+          "path": "skills/epic-infographics/scripts/animate.mjs",
+          "url": "https://github.com/OrRon/EpicInfographics/blob/bf97e589df21302aacb24d9c7631393e81b9a015/skills/epic-infographics/scripts/animate.mjs",
+          "blob": "4aec7ca261cf4e4f13a9f104aaad5172e14684a4",
+          "bytes": 9342
+        },
+        {
+          "path": "skills/epic-infographics/scripts/check.mjs",
+          "url": "https://github.com/OrRon/EpicInfographics/blob/bf97e589df21302aacb24d9c7631393e81b9a015/skills/epic-infographics/scripts/check.mjs",
+          "blob": "ad23b614789b51e364e8dc7334550a17dd891c90",
+          "bytes": 16285
+        },
+        {
+          "path": "skills/epic-infographics/scripts/render.mjs",
+          "url": "https://github.com/OrRon/EpicInfographics/blob/bf97e589df21302aacb24d9c7631393e81b9a015/skills/epic-infographics/scripts/render.mjs",
+          "blob": "344fd87dbde04e62f3ab3fbb90cd9c313ab58b2e",
+          "bytes": 3462
+        }
+      ]
+    },
+    "Owl-Listener/designer-skills": {
+      "branch": "main",
+      "sha": "42241ae6e1f74a536a731923b4ea3ec24a3a6a43",
+      "repo_url": "https://github.com/Owl-Listener/designer-skills",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 371,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "visual-critique/skills/critique-composition/SKILL.md",
+          "url": "https://github.com/Owl-Listener/designer-skills/blob/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/visual-critique/skills/critique-composition/SKILL.md",
+          "blob": "897db579a8f7fd2ff70dbbdf4fd19bad52cadaf7",
+          "bytes": 3107
+        },
+        {
+          "path": "visual-critique/skills/critique-information-density/SKILL.md",
+          "url": "https://github.com/Owl-Listener/designer-skills/blob/42241ae6e1f74a536a731923b4ea3ec24a3a6a43/visual-critique/skills/critique-information-density/SKILL.md",
+          "blob": "d9f3129974a011ec6f09fa898173f2ef9da1feca",
+          "bytes": 3412
+        }
+      ]
+    },
+    "SpaceZephyr/design-buddy": {
+      "branch": "main",
+      "sha": "f1d835f7fd56a637912eab5f79e83a9413388530",
+      "repo_url": "https://github.com/SpaceZephyr/design-buddy",
+      "visibility": "public",
+      "spdx": null,
+      "entries": 259,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "space-chart-html/SKILL.md",
+          "url": "https://github.com/SpaceZephyr/design-buddy/blob/f1d835f7fd56a637912eab5f79e83a9413388530/space-chart-html/SKILL.md",
+          "blob": "cc3336848278436f0d5125899a50f30f7e9ffc7c",
+          "bytes": 12109
+        },
+        {
+          "path": "space-slide-deck/SKILL.md",
+          "url": "https://github.com/SpaceZephyr/design-buddy/blob/f1d835f7fd56a637912eab5f79e83a9413388530/space-slide-deck/SKILL.md",
+          "blob": "7bbc922f2c6f80612440510d7043dc4218545f05",
+          "bytes": 26841
+        },
+        {
+          "path": "space-slide-deck/references/analysis-framework.md",
+          "url": "https://github.com/SpaceZephyr/design-buddy/blob/f1d835f7fd56a637912eab5f79e83a9413388530/space-slide-deck/references/analysis-framework.md",
+          "blob": "844f24f6ac7b9339d2ca313d0cdf905eef2e4332",
+          "bytes": 5241
+        },
+        {
+          "path": "space-slide-deck/scripts/merge-to-pptx.ts",
+          "url": "https://github.com/SpaceZephyr/design-buddy/blob/f1d835f7fd56a637912eab5f79e83a9413388530/space-slide-deck/scripts/merge-to-pptx.ts",
+          "blob": "d2bec01eac8d370f78181078bf5f005ecb10d60b",
+          "bytes": 3918
+        }
+      ]
+    },
+    "antvis/Infographic": {
+      "branch": "main",
+      "sha": "5e456896e2c9731c5f031a9a6b50c36eb856f585",
+      "repo_url": "https://github.com/antvis/Infographic",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 915,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "src/designs/items/BadgeCard.tsx",
+          "url": "https://github.com/antvis/Infographic/blob/5e456896e2c9731c5f031a9a6b50c36eb856f585/src/designs/items/BadgeCard.tsx",
+          "blob": "74a1fc90537f3b6ba8d28f429a390aa9df5323bd",
+          "bytes": 4906
+        },
+        {
+          "path": "src/index.ts",
+          "url": "https://github.com/antvis/Infographic/blob/5e456896e2c9731c5f031a9a6b50c36eb856f585/src/index.ts",
+          "blob": "e45371e822aa1fa840ca8a4f763a3295532b5f89",
+          "bytes": 2633
+        }
+      ]
+    },
+    "blisse-code/presentation-design-skill": {
+      "branch": "main",
+      "sha": "4e598ecfd221ff41e62027556e5fe34de8f8e1ff",
+      "repo_url": "https://github.com/blisse-code/presentation-design-skill",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 5,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "skill/SKILL.md",
+          "url": "https://github.com/blisse-code/presentation-design-skill/blob/4e598ecfd221ff41e62027556e5fe34de8f8e1ff/skill/SKILL.md",
+          "blob": "b9d9c56e488671c2099a3ea176d427e82b6669f2",
+          "bytes": 18182
+        },
+        {
+          "path": "slides.md",
+          "url": "https://github.com/blisse-code/presentation-design-skill/blob/4e598ecfd221ff41e62027556e5fe34de8f8e1ff/slides.md",
+          "blob": "f84f1ce2b16f29ecc14b027290246073ac628b16",
+          "bytes": 32385
+        }
+      ]
+    },
+    "bubkoo/html-to-image": {
+      "branch": "master",
+      "sha": "a85766ac7529d31ef9d07969269340eb5ac8d8a3",
+      "repo_url": "https://github.com/bubkoo/html-to-image",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 1428,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "src/embed-webfonts.ts",
+          "url": "https://github.com/bubkoo/html-to-image/blob/a85766ac7529d31ef9d07969269340eb5ac8d8a3/src/embed-webfonts.ts",
+          "blob": "bc720a93bc174b0486eb089b5720cc65e46ea455",
+          "bytes": 20312
+        },
+        {
+          "path": "src/index.ts",
+          "url": "https://github.com/bubkoo/html-to-image/blob/a85766ac7529d31ef9d07969269340eb5ac8d8a3/src/index.ts",
+          "blob": "d9fa2610ca58cc3a5b9e274426d2529a60e78e90",
+          "bytes": 1634
+        }
+      ]
+    },
+    "cyrus2281/MAC-SlideGenerator": {
+      "branch": "main",
+      "sha": "d85fb6a9fcab836d17e9af45d06aa353eb5e7e4d",
+      "repo_url": "https://github.com/cyrus2281/MAC-SlideGenerator",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 40,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "src/agents/presenters_team/agents.py",
+          "url": "https://github.com/cyrus2281/MAC-SlideGenerator/blob/d85fb6a9fcab836d17e9af45d06aa353eb5e7e4d/src/agents/presenters_team/agents.py",
+          "blob": "3e6524250f839bd56c638f0e3ca2edb762d84e52",
+          "bytes": 3154
+        },
+        {
+          "path": "src/agents/researchers_team/agents.py",
+          "url": "https://github.com/cyrus2281/MAC-SlideGenerator/blob/d85fb6a9fcab836d17e9af45d06aa353eb5e7e4d/src/agents/researchers_team/agents.py",
+          "blob": "d471153245fc984bcd315178ff87a31426301fa2",
+          "bytes": 3591
+        },
+        {
+          "path": "src/agents/slides_team/agents.py",
+          "url": "https://github.com/cyrus2281/MAC-SlideGenerator/blob/d85fb6a9fcab836d17e9af45d06aa353eb5e7e4d/src/agents/slides_team/agents.py",
+          "blob": "11b129e48632228a445ce42177788e318a7d5cad",
+          "bytes": 5075
+        }
+      ]
+    },
+    "d3/d3": {
+      "branch": "main",
+      "sha": "04628441044a8259892ea722146872eb7c58a41e",
+      "repo_url": "https://github.com/d3/d3",
+      "visibility": "public",
+      "spdx": "ISC",
+      "entries": 200,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "docs/d3-scale/linear.md",
+          "url": "https://github.com/d3/d3/blob/04628441044a8259892ea722146872eb7c58a41e/docs/d3-scale/linear.md",
+          "blob": "e6ff996c1f339822715dc28a5ce6f7310f95c20b",
+          "bytes": 16955
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/d3/d3/blob/04628441044a8259892ea722146872eb7c58a41e/package.json",
+          "blob": "80a89340566102a67125557991ebd572cdd70c14",
+          "bytes": 2286
+        },
+        {
+          "path": "src/index.js",
+          "url": "https://github.com/d3/d3/blob/04628441044a8259892ea722146872eb7c58a41e/src/index.js",
+          "blob": "f33e31faeca82ba3f0db7ba4fa0e2cb365a30b2a",
+          "bytes": 820
+        }
+      ]
+    },
+    "gitbrent/PptxGenJS": {
+      "branch": "master",
+      "sha": "3c9ec1b687c174952166f6a34b5e87ebf69fa469",
+      "repo_url": "https://github.com/gitbrent/PptxGenJS",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 190,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "package.json",
+          "url": "https://github.com/gitbrent/PptxGenJS/blob/3c9ec1b687c174952166f6a34b5e87ebf69fa469/package.json",
+          "blob": "e6728e1fb738b43528069796f2b2bd74ec380313",
+          "bytes": 2265
+        },
+        {
+          "path": "src/slide.ts",
+          "url": "https://github.com/gitbrent/PptxGenJS/blob/3c9ec1b687c174952166f6a34b5e87ebf69fa469/src/slide.ts",
+          "blob": "bafeca1d85ebf8b091c4dd54c341f1167dac6e1b",
+          "bytes": 7293
+        }
+      ]
+    },
+    "howseen-ai/claude-motion-design": {
+      "branch": "main",
+      "sha": "3d90d349ef3fdde9b7e89de4df4a2159c9e8697f",
+      "repo_url": "https://github.com/howseen-ai/claude-motion-design",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 31,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "skill/motion-design/SKILL.md",
+          "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/skill/motion-design/SKILL.md",
+          "blob": "623ce4a863b18cc44c4476e346e5cf819401d532",
+          "bytes": 33895
+        },
+        {
+          "path": "skill/motion-design/scripts/remake/remake_qa.py",
+          "url": "https://github.com/howseen-ai/claude-motion-design/blob/3d90d349ef3fdde9b7e89de4df4a2159c9e8697f/skill/motion-design/scripts/remake/remake_qa.py",
+          "blob": "c191388a35aded862c877a229c797d860107e498",
+          "bytes": 1523
+        }
+      ]
+    },
+    "lukasoppermann/design-tokens": {
+      "branch": "main",
+      "sha": "0acc078fb07a101910e0ab7a2870e1cf9814ffb9",
+      "repo_url": "https://github.com/lukasoppermann/design-tokens",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 296,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "src/extractor/extractFonts.ts",
+          "url": "https://github.com/lukasoppermann/design-tokens/blob/0acc078fb07a101910e0ab7a2870e1cf9814ffb9/src/extractor/extractFonts.ts",
+          "blob": "6882dda99de138d51bd5a81e1e2cc4dbe0aa228c",
+          "bytes": 4880
+        },
+        {
+          "path": "src/transformer/standardTransformer.ts",
+          "url": "https://github.com/lukasoppermann/design-tokens/blob/0acc078fb07a101910e0ab7a2870e1cf9814ffb9/src/transformer/standardTransformer.ts",
+          "blob": "c780178240fb024038cb3050daea2f640e562e6f",
+          "bytes": 9925
+        }
+      ]
+    },
+    "marp-team/marp-core": {
+      "branch": "main",
+      "sha": "01ef3a4ef0888403097e2c8f7988ea71c460cf97",
+      "repo_url": "https://github.com/marp-team/marp-core",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 163,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "src/auto-scaling/fitting-header.ts",
+          "url": "https://github.com/marp-team/marp-core/blob/01ef3a4ef0888403097e2c8f7988ea71c460cf97/src/auto-scaling/fitting-header.ts",
+          "blob": "eaac080ab24cc52fcb52230653dae5406d4cf9b8",
+          "bytes": 1767
+        }
+      ]
+    },
+    "op7418/guizang-ppt-skill": {
+      "branch": "main",
+      "sha": "93d21bf4a73a851907a6eb00acbf30618236667a",
+      "repo_url": "https://github.com/op7418/guizang-ppt-skill",
+      "visibility": "public",
+      "spdx": "AGPL-3.0",
+      "entries": 53,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/op7418/guizang-ppt-skill/blob/93d21bf4a73a851907a6eb00acbf30618236667a/SKILL.md",
+          "blob": "26556c0bd917e310c2c57dd9b2f6ae637e6e1e06",
+          "bytes": 44097
+        },
+        {
+          "path": "references/checklist.md",
+          "url": "https://github.com/op7418/guizang-ppt-skill/blob/93d21bf4a73a851907a6eb00acbf30618236667a/references/checklist.md",
+          "blob": "7e6cc07d4f337ff89611c9304ec2b61125eea452",
+          "bytes": 37470
+        },
+        {
+          "path": "scripts/check-presenter-runtime-sync.mjs",
+          "url": "https://github.com/op7418/guizang-ppt-skill/blob/93d21bf4a73a851907a6eb00acbf30618236667a/scripts/check-presenter-runtime-sync.mjs",
+          "blob": "7b58493d26ad73f88244925767a5013431e7126f",
+          "bytes": 1759
+        },
+        {
+          "path": "scripts/validate-swiss-deck.mjs",
+          "url": "https://github.com/op7418/guizang-ppt-skill/blob/93d21bf4a73a851907a6eb00acbf30618236667a/scripts/validate-swiss-deck.mjs",
+          "blob": "df5de5e1f4b0007810ae2aecc7c107dd685d17c9",
+          "bytes": 13601
+        }
+      ]
+    },
+    "op7418/guizang-social-card-skill": {
+      "branch": "main",
+      "sha": "64d02d435fb092d3b403455a875e842fc8f29b8b",
+      "repo_url": "https://github.com/op7418/guizang-social-card-skill",
+      "visibility": "public",
+      "spdx": "AGPL-3.0",
+      "entries": 57,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/op7418/guizang-social-card-skill/blob/64d02d435fb092d3b403455a875e842fc8f29b8b/SKILL.md",
+          "blob": "7d1ef9947ba4130e2dabd39690fbc806e0d671e0",
+          "bytes": 33469
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/op7418/guizang-social-card-skill/blob/64d02d435fb092d3b403455a875e842fc8f29b8b/package.json",
+          "blob": "5db3b06448685dc938c2fcb8459dce897a116dfc",
+          "bytes": 499
+        },
+        {
+          "path": "references/qa-checklist.md",
+          "url": "https://github.com/op7418/guizang-social-card-skill/blob/64d02d435fb092d3b403455a875e842fc8f29b8b/references/qa-checklist.md",
+          "blob": "da383d74686e2a86cc6587e59606352aabc4dc34",
+          "bytes": 6437
+        },
+        {
+          "path": "scripts/gz-fonts.mjs",
+          "url": "https://github.com/op7418/guizang-social-card-skill/blob/64d02d435fb092d3b403455a875e842fc8f29b8b/scripts/gz-fonts.mjs",
+          "blob": "89837e9f2190831ac7a580b54aeae14e009d9715",
+          "bytes": 27588
+        },
+        {
+          "path": "scripts/render.mjs",
+          "url": "https://github.com/op7418/guizang-social-card-skill/blob/64d02d435fb092d3b403455a875e842fc8f29b8b/scripts/render.mjs",
+          "blob": "502f8fb0da1983a13ab24f2b306cd44815bab95f",
+          "bytes": 5262
+        },
+        {
+          "path": "validate-social-deck.mjs",
+          "url": "https://github.com/op7418/guizang-social-card-skill/blob/64d02d435fb092d3b403455a875e842fc8f29b8b/validate-social-deck.mjs",
+          "blob": "9b1336238e6003983f9925839fcaa4ea141b95c1",
+          "bytes": 23881
+        }
+      ]
+    },
+    "pbakaus/impeccable": {
+      "branch": "main",
+      "sha": "f62fb69834780a3794a15656a1121ed51e915c05",
+      "repo_url": "https://github.com/pbakaus/impeccable",
+      "visibility": "public",
+      "spdx": "Apache-2.0",
+      "entries": 5955,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": ".agents/skills/impeccable/agents/impeccable_finish_reviewer.toml",
+          "url": "https://github.com/pbakaus/impeccable/blob/f62fb69834780a3794a15656a1121ed51e915c05/.agents/skills/impeccable/agents/impeccable_finish_reviewer.toml",
+          "blob": "1df7ae22fcf123dbcd04ba2077dc134dc6590145",
+          "bytes": 16602
+        },
+        {
+          "path": ".agents/skills/impeccable/reference/audit.md",
+          "url": "https://github.com/pbakaus/impeccable/blob/f62fb69834780a3794a15656a1121ed51e915c05/.agents/skills/impeccable/reference/audit.md",
+          "blob": "c6a56113598378a93a18c5548ace16b839e78625",
+          "bytes": 12662
+        }
+      ]
+    },
+    "remotion-dev/remotion": {
+      "branch": "main",
+      "sha": "0db5ccfde424f133517b16c82f759743b6898880",
+      "repo_url": "https://github.com/remotion-dev/remotion",
+      "visibility": "public",
+      "spdx": "NOASSERTION",
+      "entries": 16777,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "LICENSE.md",
+          "url": "https://github.com/remotion-dev/remotion/blob/0db5ccfde424f133517b16c82f759743b6898880/LICENSE.md",
+          "blob": "b0ad889f2b3eaee020de507ca6e98f1f1b664c9d",
+          "bytes": 2849
+        },
+        {
+          "path": "packages/core/src/use-current-frame.ts",
+          "url": "https://github.com/remotion-dev/remotion/blob/0db5ccfde424f133517b16c82f759743b6898880/packages/core/src/use-current-frame.ts",
+          "blob": "ea14bbf7a2fbcd49ae599fd95c71a0cef7a5c01b",
+          "bytes": 1633
+        }
+      ]
+    },
+    "shaikaakif/Master-Slide-Skill": {
+      "branch": "main",
+      "sha": "4ec482a6bccb7698559e4510f567ec880d44d32f",
+      "repo_url": "https://github.com/shaikaakif/Master-Slide-Skill",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 6,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "SECURITY.md",
+          "url": "https://github.com/shaikaakif/Master-Slide-Skill/blob/4ec482a6bccb7698559e4510f567ec880d44d32f/SECURITY.md",
+          "blob": "5b9e69314e4102560d9dbb1d7c0b6ee4656ebec6",
+          "bytes": 762
+        },
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/shaikaakif/Master-Slide-Skill/blob/4ec482a6bccb7698559e4510f567ec880d44d32f/SKILL.md",
+          "blob": "36b437079070099b8ae4c57152b53baefa4571e8",
+          "bytes": 57122
+        }
+      ]
+    },
+    "shaom/infocard-skills": {
+      "branch": "main",
+      "sha": "e1121078dc305e62316221c4bc8a445a9ea14cc5",
+      "repo_url": "https://github.com/shaom/infocard-skills",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 35,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "skills/editorial-card-screenshot/SKILL.md",
+          "url": "https://github.com/shaom/infocard-skills/blob/e1121078dc305e62316221c4bc8a445a9ea14cc5/skills/editorial-card-screenshot/SKILL.md",
+          "blob": "3ee1d9145d64af4e725176a6d74f8edec34eceac",
+          "bytes": 15516
+        },
+        {
+          "path": "skills/editorial-card-screenshot/references/content-fit.md",
+          "url": "https://github.com/shaom/infocard-skills/blob/e1121078dc305e62316221c4bc8a445a9ea14cc5/skills/editorial-card-screenshot/references/content-fit.md",
+          "blob": "6afb389a0f544f1aab81803a02eed2067e9808f5",
+          "bytes": 4715
+        },
+        {
+          "path": "skills/editorial-card-screenshot/scripts/capture_card.sh",
+          "url": "https://github.com/shaom/infocard-skills/blob/e1121078dc305e62316221c4bc8a445a9ea14cc5/skills/editorial-card-screenshot/scripts/capture_card.sh",
+          "blob": "ee4fffd58e0cd2c6cb223a1a3e64710c06a2ae99",
+          "bytes": 1577
+        }
+      ]
+    },
+    "siril9/presentation-skill": {
+      "branch": "main",
+      "sha": "efd899c5ddf866af2ce0001c4c9340af775d4d55",
+      "repo_url": "https://github.com/siril9/presentation-skill",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 880,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/siril9/presentation-skill/blob/efd899c5ddf866af2ce0001c4c9340af775d4d55/SKILL.md",
+          "blob": "b54aadef9628dc2651e35652b2ac56404a9f53b3",
+          "bytes": 15085
+        },
+        {
+          "path": "package.json",
+          "url": "https://github.com/siril9/presentation-skill/blob/efd899c5ddf866af2ce0001c4c9340af775d4d55/package.json",
+          "blob": "081953122686895d2b01b38fccc68dcd8f47ba6f",
+          "bytes": 14918
+        },
+        {
+          "path": "references/benchmark_protocol.md",
+          "url": "https://github.com/siril9/presentation-skill/blob/efd899c5ddf866af2ce0001c4c9340af775d4d55/references/benchmark_protocol.md",
+          "blob": "6e3cda06499185dce6ab328594062f282e1d94c2",
+          "bytes": 12352
+        },
+        {
+          "path": "references/visual_qa_prompt.md",
+          "url": "https://github.com/siril9/presentation-skill/blob/efd899c5ddf866af2ce0001c4c9340af775d4d55/references/visual_qa_prompt.md",
+          "blob": "e2f0ab614b77821c10fc914c58735e63786165bf",
+          "bytes": 5030
+        },
+        {
+          "path": "scripts/accessibility_qa.py",
+          "url": "https://github.com/siril9/presentation-skill/blob/efd899c5ddf866af2ce0001c4c9340af775d4d55/scripts/accessibility_qa.py",
+          "blob": "54a23d4a6db8151f351f7dda3e5f83a9dcdb58ef",
+          "bytes": 25355
+        },
+        {
+          "path": "scripts/audition_styles.py",
+          "url": "https://github.com/siril9/presentation-skill/blob/efd899c5ddf866af2ce0001c4c9340af775d4d55/scripts/audition_styles.py",
+          "blob": "b5f7b74c922fb2e84606531f72f1d3210f687d0e",
+          "bytes": 8915
+        }
+      ]
+    },
+    "zarazhangrui/frontend-slides": {
+      "branch": "main",
+      "sha": "9906a34d640d2111f724544cbc50f7f130569ae1",
+      "repo_url": "https://github.com/zarazhangrui/frontend-slides",
+      "visibility": "public",
+      "spdx": "MIT",
+      "entries": 243,
+      "tree_truncated": false,
+      "inspected": [
+        {
+          "path": "SKILL.md",
+          "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/SKILL.md",
+          "blob": "9b8374bf128db6d5c18921d170bdc6a230808f82",
+          "bytes": 28187
+        },
+        {
+          "path": "scripts/export-pdf.sh",
+          "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/scripts/export-pdf.sh",
+          "blob": "8493d84faea2752cc065f313ac917641e7902b98",
+          "bytes": 13615
+        },
+        {
+          "path": "scripts/extract-pptx.py",
+          "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/scripts/extract-pptx.py",
+          "blob": "498e2a5e4c9d3f11bec09a3ca54cd6731491a0e3",
+          "bytes": 2917
+        },
+        {
+          "path": "viewport-base.css",
+          "url": "https://github.com/zarazhangrui/frontend-slides/blob/9906a34d640d2111f724544cbc50f7f130569ae1/viewport-base.css",
+          "blob": "0b35133bdb60f752da6482add385eb13ca6e536b",
+          "bytes": 2742
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,4 @@
+Checked 5 slides. Wrote html, pdf, pptx at benchmarks/matter/v1
+real 3.82
+user 1.11
+sys 1.10

@@ -1,0 +1,159 @@
+{
+  "blues": {
+    "pages": 5,
+    "png_pdf_mae": [
+      2.838,
+      1.879,
+      2.034,
+      1.811,
+      1.398
+    ],
+    "issues": []
+  },
+  "eclipse": {
+    "pages": 5,
+    "png_pdf_mae": [
+      1.147,
+      1.403,
+      2.064,
+      1.485,
+      2.03
+    ],
+    "issues": []
+  },
+  "economy": {
+    "pages": 5,
+    "png_pdf_mae": [
+      0.861,
+      1.726,
+      1.63,
+      1.876,
+      1.368
+    ],
+    "issues": [],
+    "native": {
+      "text": 32,
+      "image": 1,
+      "table": 1,
+      "chart": 1
+    },
+    "office_pages": 5
+  },
+  "film": {
+    "pages": 4,
+    "png_pdf_mae": [
+      0.831,
+      1.772,
+      1.495,
+      1.093
+    ],
+    "issues": [],
+    "native": {
+      "text": 12,
+      "image": 6,
+      "table": 0,
+      "chart": 0
+    },
+    "office_pages": 4
+  },
+  "lab": {
+    "pages": 3,
+    "png_pdf_mae": [
+      1.339,
+      0.983,
+      0.698
+    ],
+    "issues": []
+  },
+  "launch": {
+    "pages": 5,
+    "png_pdf_mae": [
+      0.598,
+      1.14,
+      1.043,
+      0.903,
+      1.29
+    ],
+    "issues": [],
+    "native": {
+      "text": 19,
+      "image": 9,
+      "table": 0,
+      "chart": 0
+    },
+    "office_pages": 5
+  },
+  "phase": {
+    "pages": 1,
+    "png_pdf_mae": [
+      1.431
+    ],
+    "issues": []
+  },
+  "photo": {
+    "pages": 6,
+    "png_pdf_mae": [
+      1.071,
+      1.729,
+      1.058,
+      1.372,
+      1.044,
+      1.688
+    ],
+    "issues": []
+  },
+  "poster": {
+    "pages": 1,
+    "png_pdf_mae": [
+      0.904
+    ],
+    "issues": []
+  },
+  "print": {
+    "pages": 1,
+    "png_pdf_mae": [
+      1.081
+    ],
+    "issues": []
+  },
+  "science": {
+    "pages": 5,
+    "png_pdf_mae": [
+      1.01,
+      1.339,
+      1.741,
+      1.389,
+      1.406
+    ],
+    "issues": [],
+    "native": {
+      "text": 24,
+      "image": 5,
+      "table": 0,
+      "chart": 0
+    },
+    "office_pages": 5
+  },
+  "social": {
+    "pages": 9,
+    "png_pdf_mae": [
+      0.857,
+      1.126,
+      1.201,
+      1.256,
+      1.514,
+      1.241,
+      1.217,
+      1.218,
+      1.571
+    ],
+    "issues": []
+  },
+  "social-b": {
+    "pages": 1,
+    "png_pdf_mae": [
+      1.206
+    ],
+    "issues": []
+  }
+}

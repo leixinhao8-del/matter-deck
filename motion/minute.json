@@ -1,0 +1,23 @@
+{
+  "id":"minute","fps":24,"assets":{},
+  "scenes":[
+    {"id":"compare","bg":"#123FA3","frames":60,"caption":"两条虚拟线路，都是十二分钟一轮。","layers":[
+      {"type":"text","text":"12 分钟","x":106,"y":290,"size":171,"color":"#F8F5ED","vertical":{"y":544},"opacity":0,"keys":[{"frame":15,"opacity":1}]},
+      {"type":"text","text":"甲线每 6 分钟发一班车。","size":58,"x":114,"y":454,"vertical":{"y":753},"color":"#F8F5ED"},
+      {"type":"line","x":123,"y":650,"x2":1797,"y2":650,"vertical":{"y":940,"x2":957,"y2":940},"stroke":12,"progress":0,"keys":[{"frame":38,"progress":1,"ease":"linear"}]},
+      {"type":"disk","x":123,"y":650,"vertical":{"y":940},"radius":28},
+      {"type":"disk","x":960,"y":650,"vertical":{"x":540,"y":940},"radius":28,"start":19},
+      {"type":"disk","x":1797,"y":650,"vertical":{"x":957,"y":940},"radius":28,"start":38}
+    ]},
+    {"id":"gaps","bg":"#F8F5ED","frames":84,"caption":"乙线间隔为 2 和 10 分钟，长间隔占了周期的六分之五。","layers":[
+      {"type":"text","text":"2 + 10","x":102,"y":290,"size":171,"color":"#102C52","vertical":{"y":544}},
+      {"type":"text","text":"乙线的两段间隔长短不一。","x":114,"y":454,"size":58,"color":"#102C52","vertical":{"y":753}},
+      {"type":"line","x":123,"y":650,"x2":402,"y2":650,"vertical":{"x2":262,"y":940,"y2":940},"stroke":12,"color":"#123FA3"},
+      {"type":"line","x":402,"y":650,"x2":1797,"y2":650,"vertical":{"x":262,"y":940,"x2":957,"y2":940},"stroke":12,"color":"#FA5B32","progress":0,"keys":[{"frame":40,"progress":1,"ease":"linear"}]},
+      {"type":"disk","x":123,"y":650,"vertical":{"y":940},"radius":28,"color":"#102C52"},
+      {"type":"disk","x":402,"y":650,"vertical":{"x":262,"y":940},"radius":28,"color":"#102C52"},
+      {"type":"disk","x":1797,"y":650,"vertical":{"x":957,"y":940},"radius":28,"color":"#102C52","start":40},
+      {"type":"text","text":"10 分钟","x":1100,"align":"center","y":815,"size":70,"vertical":{"x":610,"y":1120},"color":"#102C52","opacity":0,"keys":[{"frame":36,"opacity":0},{"frame":51,"opacity":1}]}
+    ]}
+  ]
+}

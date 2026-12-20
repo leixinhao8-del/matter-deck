@@ -1,46 +1,41 @@
-# 本地排版与检查
+# 本地制作与复核
 
-## 快速开始
+Node.js 20 以上，按仓库根目录 README 准备依赖。所有静态任务只需一个本地 Chrome 或 Playwright Chromium，不调用图片 API。进入项目工作目录，令 SKILL 指向这份仓库的绝对路径，在新文件 `issue.cjs` 中使用下列方式。保留整个源码目录，脚本依赖同级 core 代码。
 
-设 `SKILL` 为本技能的实际目录。在项目中复制两个脚本，修改项目里的副本。相对路径以运行命令时所在目录为准。先输出在工作目录，核验后把成品移入用户指定位置。
-
-```bash
-mkdir -p work/editorial
-cp "$SKILL/scripts/deck.cjs" work/editorial/
-cp "$SKILL/scripts/example.cjs" work/editorial/issue.cjs
-node work/editorial/issue.cjs work/editorial/issue
+```js
+const path = require('node:path')
+const {Page,build} = require(path.join(process.env.SKILL,'scripts/deck.cjs'))
+const page = new Page('纸的两面','#FEF4CC',{preset:'social',safe:70})
+page.text(80,90,920,'把纸翻过来。',102,'#121D24',{face:'PingFang SC',bold:true,leading:1.5})
+page.shape(80,400,920,680,'#121D24')
+page.text(120,650,810,'背面也有字。',88,'#FEF4CC',{face:'PingFang SC',leading:1.5})
+build('out/v01/book','纸的两面',[page],['html','pdf','pptx','png','jpg','svg','overview','zip'],{scale:1})
+  .catch(err=>{ console.error(err); process.exitCode=1 })
 ```
 
-原样运行会得到四页《一张纸，八页》示例。它展示了折痕从拼版到俯视再到翻页的过程。换主题时重新写文字和插画，删掉示例专属页脚。完整例子见 [example.cjs](../scripts/example.cjs)。通用代码见 [deck.cjs](../scripts/deck.cjs)。
+从工作目录运行 `SKILL=/absolute/path/to/matter-deck node issue.cjs`。复杂任务可在独立项目中引用 `core/project.cjs`，按 [日食材料](../studio/solar.json)、[手绘代码](../studio/solar.cjs) 和 [运行入口](../studio/run.cjs) 编写自己的文稿和图层。无需修改安装目录。
 
-需要 Node、Playwright 和 Chromium。脚本会查当前项目、Node 模块搜索路径和 Codex 随附的 Node 依赖，优先用本机 Mac 的 Chrome，可设置 CHROME_PATH 指向其他可用的 Chromium 可执行文件。PPTX 另需 pptxgenjs 4。脚本不自动安装软件，不需要图像 API 或在线字体。环境缺依赖时使用已有等效工具，说明实际导出的版本。
+## 常用接口
 
-## 可用接口
+画布以左上角为原点，逻辑像素为单位。同一 build 内宽高一致。deck 1920×1080、social 1080×1440、ig 1080×1350、square 1080²、story 1080×1920、a4 1240×1754。A4 输出 PDF 目标为 210×297 mm。自定义如 `{width:1800,height:900,safe:72}`，不要混用 a4 与自定义尺寸。scale 放大位图，逻辑页与最终长边上限 16384，实际内存和浏览器上限更低。
 
-- `new Page('目录页名','#RRGGBB')` 生成 1920 × 1080 逻辑页。位置以左上角为原点。图层依次叠加。
-- `page.text(x,y,w,'文字',size,'#RRGGBB',{face:'Songti SC',leading:1.5,align:'left'})` 支持 bold、italic、left/center/right。请用显式换行符 `\n` 编排断句，默认不自动折行。高度按行数 × 字号 × leading 分配。大号中文留出字面上下空间。另留少量横向余量给办公软件字体差异。
-- `page.art(x,y,w,h,svgString,'图意')` 接受自行编写的完整 SVG 字符串，根节点需有 xmlns 和 viewBox。动态文本先用导出的 esc 转义。图解中的重要标签请另用 text，便于改字。SVG 内的字随插图输出。
-- `page.image(x,y,w,h,localPath,'图意','contain')` 以原比例放置本地 JPG、PNG 或 SVG。可选 cover 居中裁切，裁切后复核关键部位。位置和大小属于各自图层。色值用六位十六进制。
-- `await build('work/name','文档标题',pages,['html','pdf','pptx'])` 最后一个参数可只选所需格式。省略时导出三种。为每次任务选新文件名。脚本先校验画布边界，再在浏览器检查文本框越界、文字框相交与翻页，发现异常会报错。报错时可能已写出 HTML，旧版 PDF、PPTX 也可能还在，不能直接交付。
-- PPTX 宽屏，文字是独立文本框。插图和照片各自输出为两倍分辨率的 PNG 对象。需要图形逐点可编辑、可重算的图表或可改行列的表格时，改用原生对象。浏览器的 SVG 保持矢量，PDF 的矢量保留取决于浏览器。网页支持目录、方向键、Home、End 与滑动，全屏取决于浏览器权限。
+- `grid(page,12,24,96)(2,5)` 返回从第 3 栏起跨 5 栏的 x 和 w。普通图层按写入顺序叠放，支持 rotate、bleed 和 overlap。后两者须给出原因，例如整幅图出血或有意叠字。给定理由不会消除真实遮挡，必须看图。
+- `text(x,y,w,value,size,color,options)` 默认手动换行。face、bold、italic、align、leading 控制字形与行距。长段可设置 `flow:true,maxLines:4` 先用浏览器测宽，改写折行后再测一次。超行或碰撞应改文案、分栏、分页或重新布局。不要只把字号缩小。跨平台字体替换会影响断行。
+- `image(x,y,w,h,file,alt,'cover',{focus:[.8,.5]})` 使用本地 JPG、PNG、SVG，contain 留全图，cover 按比例填框。人物裁切另用 [Photo](../photo/README.md) 的保护区。`art(x,y,w,h,svg,alt)` 接受含 xmlns、viewBox 的静态 SVG。动态文字用 esc 转义。图中必须可编辑的文字请用独立 text。仅处理可信工程，SVG 检查不能代替安全隔离。
+- `shape(x,y,w,h,color,{type:'ellipse'})` 画椭圆，默认矩形。`table(x,y,w,h,rows,{size:36,accent:'#EFEFEF'})` 使用等宽列。`chart(x,y,w,h,{labels,values,unit,source},{size:34,accent:'#13593A'})` 支持单系列非负数横条，须有正值与单位来源。讲者备注用 `speaker(text)`。参考[统计报告](../studio/commission.cjs)。
+- `build(base,name,pages,formats,options)` 以 base 作文件前缀。编号图统一叫 01-cover、02-content 等，每套稿件必须使用不同目录。已完成的同名成品会被更新，旧目录里多余页不会自动删除。请用新版本目录。失败时检查临时文件及旧成果时间。zip 只打包本次导出，设计记录和源码需另外保存。
+- `publish(id,work,session,formats,root)` 为 compose 的结果附上 brief、fact-registry、matter-dna、narrative 和 layout JSON。layout 存放原始图层和内嵌素材，重新导出时会重测显式 flow。图片内可能保留完整原片、EXIF 或私人信息。
 
-## 技术检查之外
+## 回读和修改
 
-没有自动检查能判断图意是否合适。逐页查看合成效果，特别是文本与图层互相遮挡、图内文字和照片裁切。大体量照片先按实际像素准备副本，避免多次嵌入原片拖慢浏览器。PPTX 在另一台电脑可能替换字体。可用以下命令单独渲染办公版，和浏览器版逐页比对。若没有办公软件，区分结构检查和实际渲染结果。
-
-```bash
-mkdir -p work/office
-soffice --headless --convert-to pdf --outdir work/office work/editorial/issue.pptx
+```sh
+node scripts/matter.cjs plan studio/solar.json science
+node scripts/matter.cjs impact studio/solar.json work/revised.json
+node scripts/matter.cjs render dist/studio/science/layout.json dist/round2 html,pdf,png,pptx,zip 1
+python3 scripts/office_preview.py dist/studio/science/book.pptx dist/office-final-science 'Songti SC' 'PingFang SC' 'Baskerville' 'Helvetica Neue' 'Menlo'
+python3 scripts/audit.py
 ```
 
-两份 PDF 分开放置，避免相互覆盖。用可用的 PDF 工具逐页看图，检查页数与正文。编辑要求高时还要打开 PPTX 包核对文本框、图片或图表对象。对外只交付需要的文件。
+第二行的 revised.json 是你修改过的材料文件。impact 对照 fact id 和内容，只能定位明确引用变化证据的页。它不会主动改稿，手写标题、插图、网站和视频中的复述要一起复核。render 只接受内嵌图片的可信 layout 数组，输出目录必须全新。更改事实优先回原始材料和绘制程序，改单页文字可以编辑 layout 副本。
 
-## macOS 上办公预览里中文消失时
-
-测试时，macOS 上的无头 LibreOffice 曾把宋体、苹方全换成 Linux Libertine。PDF 能提取中文，实际画面却空白。可用 [office_preview.py](../scripts/office_preview.py) 临时关联已安装的所需字体。需要 Python 3、soffice 和 fc-match。最后的字体参数按实际文件调整，检查输出的匹配名称，避免误用回退字体。脚本只影响本次预览，使用独立临时配置，不分发字体。
-
-```bash
-python3 "$SKILL/scripts/office_preview.py" work/editorial/issue.pptx work/office-check 'Songti SC' 'PingFang SC' 'Baskerville'
-```
-
-指定新的检查目录。重新看导出的每一页，即使脚本报告成功，也要确认字形实际可见。
+预览脚本可选，需 soffice、Python 3 和 fc-match，指定字体时只在临时目录做映射。macOS 无头 Office 曾出现文字能提取却没有中文字形的情况。打开生成的预览，检查每页。audit.py 需 PyMuPDF、Pillow，按默认目录检查已生成的样本，不是通用用户文档审查器。

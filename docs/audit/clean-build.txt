@@ -1,0 +1,274 @@
+
+> matter-deck@2.0.0-dev.1 test
+> node --test tests/*.test.cjs photo/*.test.cjs motion/*.test.cjs
+
+✔ first frame, cut and last frame follow half-open semantics (11.562625ms)
+✔ bad durations, duplicate names and missing assets fail before rendering (3.132209ms)
+✔ two independent checksums match for the same bytes (0.462375ms)
+✔ release and education specs are contiguous and each cut has a caption (1.246792ms)
+✔ reject unsupported programs, invalid layer intervals and broken curves (0.4025ms)
+✔ local image boundary excludes symlink escapes (1.779416ms)
+✔ angle labels and reference links come from the solar fact registry (0.822209ms)
+✔ orientation-independent keyframe sampling is order independent (1.273ms)
+✔ synthetic score writes deterministic stereo PCM for the exact sample count (80.016ms)
+✔ archive pixels match their source hashes and public-domain records (11.047458ms)
+✔ visible area follows rightmost detail at square aspect ratio (0.900208ms)
+✔ missing protection data defaults to full view and invalid data fail closed (0.379959ms)
+✔ never clip an approved box, independent of aspect ratio (7.983375ms)
+✔ reject exact copies and preserve editorial order or sort by date (23.296625ms)
+✔ facing leaves share identical placement and retain one registered source (21.453041ms)
+✔ offline C exercise has 12 audible bars without clipping (100.328ms)
+✔ catches a box outside the 16:9 canvas (5.871916ms)
+✔ escapes a user caption (0.232458ms)
+✔ keeps illustration and editable text distinct (3.802042ms)
+✔ wait times are weighted by interval length (0.081333ms)
+✔ custom and print sizes, grid spans (3.340875ms)
+✔ requires intentional bleed and sourced charts (4.261792ms)
+✔ mixed canvas, bad export and empty requests stop before writing (0.421292ms)
+✔ protect the ledger and reject unsupported claims (1.912625ms)
+✔ three different decisions required for art direction (1.422334ms)
+✔ trace changed evidence through independent narratives (10.28275ms)
+✔ round trip layout with embedded artwork and Office data (38.682416ms)
+✔ layouts cannot read a file from disk (3.837333ms)
+✔ untrusted embedded SVG and numeric CSS attempts are rejected (2.865542ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 302.943333
+
+> matter-deck@2.0.0-dev.1 demo
+> node scripts/example.cjs dist/paper
+
+Checked 4 pages, html, pdf, pptx -> dist/paper
+
+> matter-deck@2.0.0-dev.1 transit
+> node scripts/transit.cjs dist/transit
+
+Checked 4 pages, html, pdf, pptx -> dist/transit
+
+> matter-deck@2.0.0-dev.1 verify
+> node scripts/verify.cjs
+
+Checked 1 pages, png, jpg, svg, html, pdf, pptx, overview, zip -> dist/check/a4/test
+Checked 1 pages, png, jpg, svg, html, pdf, pptx, overview, zip -> dist/check/ig/test
+Checked 1 pages, png, jpg, svg, html, pdf, pptx, overview, zip -> dist/check/square/test
+Checked 1 pages, png, jpg, svg, html, pdf, pptx, overview, zip -> dist/check/story/test
+Checked 1 pages, png, jpg, svg, html, pdf, pptx, overview, zip -> dist/check/social/test
+Checked 1 pages, png, jpg, svg, html, pdf, pptx, overview, zip -> dist/check/custom/test
+Verified canvases, measured repair, offline HTML, 2x raster, SVG parsing, zip, rejection and input protection.
+
+> matter-deck@2.0.0-dev.1 studio
+> node studio/run.cjs && node studio/site.cjs
+
+Checked 1 pages, html, pdf, png, jpg, svg, overview -> dist/studio/phase/book
+Checked 5 pages, html, pdf, png, jpg, svg, overview, pptx -> dist/studio/economy/book
+Checked 4 pages, html, pdf, png, jpg, svg, overview, pptx -> dist/studio/film/book
+Checked 3 pages, html, pdf, png, jpg, svg, overview -> dist/studio/lab/book
+Checked 5 pages, html, pdf, png, jpg, svg, overview, pptx -> dist/studio/science/book
+Checked 5 pages, html, pdf, png, jpg, svg, overview -> dist/studio/eclipse/book
+Checked 1 pages, html, pdf, png, jpg, svg, overview -> dist/studio/poster/book
+Checked 5 pages, html, pdf, png, jpg, svg, overview, pptx -> dist/studio/launch/book
+Checked 1 pages, html, pdf, png, jpg, svg, overview -> dist/studio/print/book
+Checked 9 pages, html, pdf, png, jpg, svg, overview -> dist/studio/social/book
+Checked 1 pages, html, pdf, png, jpg, svg, overview -> dist/studio/social-b/book
+Offline viewer OK at width 1440
+Offline viewer OK at width 390
+Offline viewer OK at width 360
+Checked 1 pages, svg, png, jpg -> dist/studio/identity/banner/banner
+Checked 1 pages, svg, png, jpg -> dist/studio/identity/word/word
+Checked 1 pages, svg, png, jpg -> dist/studio/identity/modules/modules
+
+> matter-deck@2.0.0-dev.1 photo
+> node photo/rail.cjs && node photo/blues.cjs && node photo/verify.cjs
+
+Checked 6 pages, html, pdf, png, jpg, svg, overview -> dist/studio/photo/book
+Checked 1 pages, png, jpg, svg -> dist/studio/photo/alternate/book
+Checked 2 pages, png, pdf -> dist/studio/photo/spread/book
+Checked 5 pages, html, pdf, png, jpg, svg, overview -> dist/studio/blues/book
+Checked 1 pages, png, jpg, svg -> dist/studio/blues/alternate/book
+blues 5 slides at 375 CSS px, both covers at 180 CSS px
+photo 6 slides at 375 CSS px, both covers at 180 CSS px
+30s audio decoded, bar 9 click → G → F with cursor, no external requests
+books 13 pages 51
+max mean pixel error (2.838, 'blues')
+Checked 5 pages, html, pdf, pptx, png, zip -> dist/new01/book
+Checked 6 pages, png -> dist/new02/book
+landscape 0 / 144
+landscape 120 / 144
+<repo>/dist/portable/dist/motion/minute/landscape.mp4 2.3s
+portrait 0 / 144
+portrait 120 / 144
+<repo>/dist/portable/dist/motion/minute/portrait.mp4 2.385s
+{
+  file: 'landscape.mp4',
+  sha256: '003130488fcfe5f57b074d341c716f293bb153e5682d713ae97b2c36264e2932',
+  width: 1920,
+  height: 1080,
+  framesDecoded: 144,
+  fps: '24/1',
+  seconds: 6,
+  verifiedAssets: 0,
+  verifiedShots: 2,
+  captionsMatched: true,
+  sound: null,
+  meanLumaChange: 1.279,
+  review: { flatLumaFrames: [], largeLumaChangesInsideShot: [] }
+}
+{
+  file: 'portrait.mp4',
+  sha256: '6dce93804077ad78693e0e4cd6589dcb06c8b02f5c606a0161b0f95ce53afc5e',
+  width: 1080,
+  height: 1920,
+  framesDecoded: 144,
+  fps: '24/1',
+  seconds: 6,
+  verifiedAssets: 0,
+  verifiedShots: 2,
+  captionsMatched: true,
+  sound: null,
+  meanLumaChange: 1.276,
+  review: { flatLumaFrames: [], largeLumaChangesInsideShot: [] }
+}
+Captured 6 interactive states
+node:fs:556
+  return binding.open(
+                 ^
+
+Error: ENOENT: no such file or directory, open '<repo>/motion/product/landscape.json'
+    at Object.openSync (node:fs:556:18)
+    at Object.readFileSync (node:fs:440:35)
+    at json (<repo>/dist/portable/motion/verify.cjs:11:36)
+    at verify (<repo>/dist/portable/motion/verify.cjs:15:16)
+    at Object.<anonymous> (<repo>/dist/portable/motion/verify.cjs:95:60)
+    at Module._compile (node:internal/modules/cjs/loader:1873:14)
+    at Object..js (node:internal/modules/cjs/loader:2013:10)
+    at Module.load (node:internal/modules/cjs/loader:1596:32)
+    at Module._load (node:internal/modules/cjs/loader:1398:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19) {
+  errno: -2,
+  code: 'ENOENT',
+  syscall: 'open',
+  path: '<repo>/motion/product/landscape.json'
+}
+
+Node.js v26.3.1
+
+The preceding test harness referenced ../../motion/product instead of ../motion/product. Re-running from dist/portable with the corrected paths.
+node:internal/assert/utils:146
+  throw error;
+  ^
+
+AssertionError [ERR_ASSERTION]: Outdated source dist/studio/print/01-cover.png
++ actual - expected
+
++ '603651f2fd225f0e4ce5aad2069d542acbfa3c42a0fb2e5f75a5efe0cadfca2e'
+- '3fe29df199768f2c728d094a48677bc93df93b80a887aa06ef81e4b511eb3ea5'
+
+    at verify (<repo>/dist/portable/motion/verify.cjs:36:40)
+    at Object.<anonymous> (<repo>/dist/portable/motion/verify.cjs:95:60)
+    at Module._compile (node:internal/modules/cjs/loader:1873:14)
+    at Object..js (node:internal/modules/cjs/loader:2013:10)
+    at Module.load (node:internal/modules/cjs/loader:1596:32)
+    at Module._load (node:internal/modules/cjs/loader:1398:12)
+    at wrapModuleLoad (node:internal/modules/cjs/loader:255:19)
+    at Module.executeUserEntryPoint [as runMain] (node:internal/modules/run_main:154:5)
+    at node:internal/main/run_main_module:33:47 {
+  generatedMessage: false,
+  code: 'ERR_ASSERTION',
+  actual: '603651f2fd225f0e4ce5aad2069d542acbfa3c42a0fb2e5f75a5efe0cadfca2e',
+  expected: '3fe29df199768f2c728d094a48677bc93df93b80a887aa06ef81e4b511eb3ea5',
+  operator: 'strictEqual',
+  diff: 'simple'
+}
+
+Node.js v26.3.1
+
+The print poster shared a leading value changed after its first export. Restored its original 1.25 leading explicitly in studio/brand.cjs, rebuilt print and verified the clean build against the original assets.
+51 of 51 numbered PNG files identical by bytes, on the same computer.
+{
+  file: 'landscape.mp4',
+  sha256: 'b10c3ade8cceb89ce24335ab955934d8b1315a4155b75570916d2456987e6d2f',
+  width: 1920,
+  height: 1080,
+  framesDecoded: 864,
+  fps: '24/1',
+  seconds: 36,
+  verifiedAssets: 27,
+  verifiedShots: 11,
+  captionsMatched: true,
+  sound: {
+    sampleRate: 48000,
+    channels: 2,
+    integratedLUFS: -16.13,
+    truePeakDBTP: -2.69
+  },
+  meanLumaChange: 4.527,
+  review: { flatLumaFrames: [], largeLumaChangesInsideShot: [] }
+}
+{
+  file: 'portrait.mp4',
+  sha256: 'e55851ff465caf92fde1bb14981c977e133c1ca6eea65880ac25f6064ce94d43',
+  width: 1080,
+  height: 1920,
+  framesDecoded: 864,
+  fps: '24/1',
+  seconds: 36,
+  verifiedAssets: 27,
+  verifiedShots: 11,
+  captionsMatched: true,
+  sound: {
+    sampleRate: 48000,
+    channels: 2,
+    integratedLUFS: -16.13,
+    truePeakDBTP: -2.69
+  },
+  meanLumaChange: 4.475,
+  review: { flatLumaFrames: [], largeLumaChangesInsideShot: [] }
+}
+{
+  file: 'landscape.mp4',
+  sha256: 'b57bd1e5dee2b51dea7bcfae6412f5d48efca5b6b4aadf016725e3b720a53179',
+  width: 1920,
+  height: 1080,
+  framesDecoded: 288,
+  fps: '24/1',
+  seconds: 12,
+  verifiedAssets: 1,
+  verifiedShots: 3,
+  captionsMatched: true,
+  sound: {
+    sampleRate: 48000,
+    channels: 2,
+    integratedLUFS: -16.52,
+    truePeakDBTP: -3.48
+  },
+  meanLumaChange: 0.605,
+  review: { flatLumaFrames: [], largeLumaChangesInsideShot: [] }
+}
+{
+  file: 'portrait.mp4',
+  sha256: 'c28c42444bf66fcbccc07c169fd9ae96727414b2cf832faa50e235abe39e05db',
+  width: 1080,
+  height: 1920,
+  framesDecoded: 288,
+  fps: '24/1',
+  seconds: 12,
+  verifiedAssets: 1,
+  verifiedShots: 3,
+  captionsMatched: true,
+  sound: {
+    sampleRate: 48000,
+    channels: 2,
+    integratedLUFS: -16.52,
+    truePeakDBTP: -3.48
+  },
+  meanLumaChange: 0.618,
+  review: { flatLumaFrames: [], largeLumaChangesInsideShot: [] }
+}
+
+Local gallery verification, 2026-12-16
+390px and 1440px, 13 entries, 121 local references resolved in each run.

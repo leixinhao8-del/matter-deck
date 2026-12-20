@@ -1,0 +1,9 @@
+{
+ "id":"eclipse","engine":"solar-motion","brief":"把相近的视直径讲清楚，最后留下安全观测建议。给中学生的 12 秒自读短片，图为几何示意。",
+ "fps":24,"audio":"matter-score","assets":{},
+ "scenes":[
+  {"id":"question","frames":68,"paint":"question","bg":"#0B152D","caption":"小小的月亮，怎么遮住太阳？","action":"月面从侧边靠近太阳圆心，投影保持锐边。"},
+  {"id":"angle","frames":122,"paint":"angle","bg":"#0B152D","caption":"太阳很大，也很远。日月的视直径都在半度左右。","action":"一对视线从观察点发出。按半径和距离推算并标出两者的视直径。"},
+  {"id":"compare","frames":98,"paint":"compare","bg":"#0B152D","caption":"对齐时，月亮看起来更大才可能全食。勿裸眼直视太阳。","action":"固定太阳的投影，对照日全食和日环食的几何条件。温和提示安全。"}
+ ]
+}
