@@ -8,6 +8,18 @@ An editorial presentation skill for Codex, built around Chinese typography. Pick
 
 **Unsure what to make?** Attach your material and try “Use $matter-deck to help me present this coffee shop.” Depending on your audience, the same photos might work as a leasing proposal, a storefront poster or a phone carousel. Pick an option, type your own answer or ask the skill to decide. Clients without interactive choices use numbered replies. The skill asks at most four questions per brief and starts immediately when the request is clear.
 
+## What color is 青?
+
+In three lines of Tang poetry, 青 (*qīng*) describes a blue sky, green hills and black hair. The lesson asks students to choose the colors before revealing them in the verse.
+
+[![The three phrases 青天, 青山 and 青丝 appear in blue, green and ink black beneath a detail of Wang Ximeng’s landscape scroll.](examples/qing/02-poems.png)](examples/qing/)
+
+Each highlighted phrase has its own editable text box. The final slide leaves a line by Wang Wei uncolored for the class to try. The PowerPoint file includes speaker notes in Chinese.
+
+[All three slides and the prompt](examples/qing/) · [Download PPTX](https://github.com/leixinhao8-del/matter-deck/raw/refs/heads/main/examples/qing/qing.pptx) · [View PDF](examples/qing/qing.pdf)
+
+## Bus timetables and paper folding
+
 ![When a bus runs every six minutes on average, how long do you wait?](docs/images/transit.png)
 
 ![Eight pages folded from one sheet of paper](docs/images/paper.png)
