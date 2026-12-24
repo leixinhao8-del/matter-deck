@@ -17,3 +17,13 @@ test('repeated sentence openings are reviewed in context and use original layer 
  const pages=[page('从山脚到河边'),p,{items:[]},p];
  assert.deepEqual(reviewCopy(pages).map(x=>x.id),[[2,2]]);
 });
+test('review sequences and vague referents without changing artwork',()=>{
+ const pages=[page('没有碰过的地方'),page('从哪上车？'),page('等多久？'),page('要换乘吗？'),page('「没有碰过的地方」')];
+ const copy=structuredClone(pages);
+ assert.deepEqual(reviewCopy(pages).map(x=>x.id),[[1,1],[3,1]]);
+ assert.deepEqual(pages,copy);
+});
+test('keep a meaningful question and a quotation, flag clusters and unsupported author reactions',()=>{
+ const pages=[page('平均要等三分钟吗？','他说「能改吗？能换吗？」'),page('折纸','能改字吗？能换图吗？','我盯着看了一会儿。')];
+ assert.deepEqual(reviewCopy(pages).map(x=>x.id),[[2,2],[2,3]]);
+});

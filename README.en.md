@@ -56,7 +56,9 @@ npx playwright install chromium &&
 npm run demo
 ```
 
-If you already have a clean clone on main, use `git pull --ff-only origin main && npm ci --ignore-scripts && npm test` from that directory. Back up local edits before updating a manual installation. Keep the full repository together. Start a new Codex session. Restart Codex if the skill is missing.
+With 1.2.0 or later, standard macOS and Linux installs can check the latest stable GitHub Release on use, at most once per day. To check manually, run `node scripts/update.cjs check`. Approval is required before backup, download and replacement. Local edits remain in the backup and are not merged. Set `MATTER_DECK_NO_UPDATE=1` to skip automatic checks. [Update and recovery guide](references/updates.md).
+
+For older installs without the checker, if you already have a clean clone on main, use `git pull --ff-only origin main && npm ci --ignore-scripts && npm test` from that directory. Back up local edits before updating a manual installation. Keep the full repository together. Start a new Codex session. Restart Codex if the skill is missing.
 
 > Use $matter-deck to turn my notes into four slides. Start with the observation that contradicts my hypothesis. Draw the comparison before introducing the equation. Give me an editable PPTX and a PDF.
 

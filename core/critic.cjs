@@ -71,7 +71,7 @@ function reviewCopy(pages){
   [/业内普遍认为|众所周知|有研究表明|据权威数据显示/u,'复核出处、年份和口径。'],
   [/^(?:随着时代的发展|在这个日新月异的时代|值得一提的是)/u,'删掉铺垫后，意思是否更清楚？']
  ];
- let previous='';
+ let previous='',questions=0;
  for(const [i,page] of pages.entries()){
   const texts=page.items.flatMap((item,j)=>item.kind==='text'?[{j,text:item.value.replace(/\n/g,'').trim(),size:item.size}]:[]);
   const title=texts.reduce((best,t)=>!best||t.size>best.size?t:best,null);
@@ -80,12 +80,20 @@ function reviewCopy(pages){
   for(const t of texts){
    if(/^(?:“.*”|「.*」|『.*』|".*")[。！？]?$/u.test(t.text))continue;
    for(const [re,reason] of rules)if(re.test(t.text))suggest(t.j,reason);
+   const plain=t.text.replace(/“[^”]*”|「[^」]*」|『[^』]*』|"[^"]*"/gu,'');
+   if((plain.match(/[？?]+/gu)||[]).length>=2)suggest(t.j,'这一段有多个问题，试着把最有用的答案放在前面。');
+   if(/我(?:盯着|愣了|忍不住|突然意识到|不禁|这才发现)/u.test(plain))suggest(t.j,'核对第一人称经历是否出自作者。原话可以保留。');
    if(t===title){
+    if(/[？?]$/u.test(plain))pattern='question';
+    if(/^(?:没(?:有)?|未|不).{1,9}的(?:地方|东西|部分|角落|瞬间)$/u.test(plain))suggest(t.j,'说明页可写出具体对象和动作。作品原名保留。');
+
     if(/不是.{1,30}而是/u.test(t.text))pattern='contrast';
     else if(/^从.{1,20}到/u.test(t.text))pattern='range';
-    if(pattern&&pattern===previous)suggest(t.j,'连续两页标题句式相同，检查是否有意并列。');
+    if(pattern&&pattern!=='question'&&pattern===previous)suggest(t.j,'连续两页标题句式相同，检查是否有意并列。');
    }
   }
+  questions=pattern==='question'?questions+1:0;
+  if(questions===2)suggest(title.j,'标题连续设问。保留练习或真实提问，其他页试读直接给答案的版本。');
   previous=pattern;
  }
  return issues;

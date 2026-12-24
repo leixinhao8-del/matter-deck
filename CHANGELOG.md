@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.0
+
+- 中文审稿增加整套标题连读、第一人称经历核对和图注示例。内置检查器为连续设问、含糊的标题及部分需核实的表述提供提示，保留原稿。
+- 增加使用时的 GitHub 稳定版检查。确认版本后备份当前安装，下载、检查并替换。保留本地备份，切换失败时尝试还原。[更新说明](references/updates.md)
+- 区分制作时重排和导出后手动改字，保留全部历史案例。
+
 ## 1.1.0
 
 - Keep the original bus and booklet examples, including the source scripts and published files. Add an [eclipse lesson, mobile sequence and poster](examples/eclipse/).
