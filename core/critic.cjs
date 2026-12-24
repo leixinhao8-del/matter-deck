@@ -71,6 +71,10 @@ function reviewCopy(pages){
   [/业内普遍认为|众所周知|有研究表明|据权威数据显示/u,'复核出处、年份和口径。'],
   [/^(?:随着时代的发展|在这个日新月异的时代|值得一提的是)/u,'删掉铺垫后，意思是否更清楚？']
  ];
+ const toneCues=[
+  /(?:这回|这下|现在)你(?:们)?(?:可以|就能|不妨)[^。！？!?]{0,16}自己(?:算一算|看一看|想一想|查一查|数一数|看看|[算看想查数](?:一遍|一下|吧))/u,
+  /(?:这下|这回|你们?)总该(?:看懂|听懂|明白|看明白|懂)了?吧|这么简单还(?:用|要|需要)问/u
+ ];
  let previous='',questions=0;
  for(const [i,page] of pages.entries()){
   const texts=page.items.flatMap((item,j)=>item.kind==='text'?[{j,text:item.value.replace(/\n/g,'').trim(),size:item.size}]:[]);
@@ -81,6 +85,10 @@ function reviewCopy(pages){
    if(/^(?:“.*”|「.*」|『.*』|".*")[。！？]?$/u.test(t.text))continue;
    for(const [re,reason] of rules)if(re.test(t.text))suggest(t.j,reason);
    const plain=t.text.replace(/“[^”]*”|「[^」]*」|『[^』]*』|"[^"]*"/gu,'');
+   // A narrow cue for rereading, not a judgement on intent. Ignore quoted examples.
+   if(toneCues.some(re=>re.test(plain))){
+    suggest(t.j,'复读这句的语气。图注可以直接说明原因或结果，课堂练习可保留。');
+   }
    if((plain.match(/[？?]+/gu)||[]).length>=2)suggest(t.j,'这一段有多个问题，试着把最有用的答案放在前面。');
    if(/我(?:盯着|愣了|忍不住|突然意识到|不禁|这才发现)/u.test(plain))suggest(t.j,'核对第一人称经历是否出自作者。原话可以保留。');
    if(t===title){

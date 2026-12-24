@@ -27,3 +27,20 @@ test('keep a meaningful question and a quotation, flag clusters and unsupported 
  const pages=[page('平均要等三分钟吗？','他说「能改吗？能换吗？」'),page('折纸','能改字吗？能换图吗？','我盯着看了一会儿。')];
  assert.deepEqual(reviewCopy(pages).map(x=>x.id),[[2,2],[2,3]]);
 });
+
+test('flag a dismissive ending across a soft line break without rewriting the slide',()=>{
+ const pages=[page('等车这页，换个问法','这回你可以沿着红线，\n自己算一遍。'),page('改稿','这下总该看明白了吧？')];
+ const original=structuredClone(pages);
+ const issues=reviewCopy(pages);
+ assert.deepEqual(issues.map(x=>[x.id,x.level]),[[[1,2],'suggest'],[[2,2],'suggest']]);
+ assert(issues.every(x=>x.reason.includes('语气')));
+ assert.deepEqual(pages,original);
+});
+test('retain neutral explanations, instructions, exercises and quoted examples',()=>{
+ assert.deepEqual(reviewCopy([
+  page('8:03 到站，哪班车先来？','8:03 到站，刚好错过了 8:02 的乙线。下一班要到 8:12 才来。'),
+  page('练习','请先自己算一遍，再和同桌核对。','现在你可以选择自己喜欢的颜色。','现在你可以自己查看预览。'),
+  page('折页','沿虚线对折。','先算出两班车的间隔。'),
+  page('改稿记录','上次写的是「这回你可以沿着红线，自己算一遍。」','“这下总该看明白了吧？”')
+ ]),[]);
+});
